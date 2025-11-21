@@ -1,0 +1,993 @@
+participant_id,age,gender,experience_with_AI_art,wordset_number,image_id,wordset,wordset_dsi,creativity_rating_1,creativity_rating_2,creativity_rating_3,dalle_creativity,dat,aut_originality,gf,wordsum,extraversion,agreeableness,conscientiousness,emotional_stability,openness
+1,24,other,No,1,1,let it roll let it vibe,0.71474284,2,1,1,1.333333333,75.43726315,2.7125,5,8,2,5,4.5,2.5,5.5
+3,34,female,No,1,3,A peaceful pond beside a willow tree. ,0.67707849,1,1,2,1.333333333,77.25468522,2.4625,6,9,2.5,5.5,5,3,4.5
+5,75,female,Yes,1,5,moon elegant wineglass blue mountain tiger,0.71949172,4,2,3,3,84.10266646,3,5,12,2.5,5.5,4.5,4.5,4.5
+6,37,male,No,1,6,a lizard made out of rock walks on the moon,0.76980978,4,3,3,3.333333333,90.43564138,2.8875,4,10,1,5,4,2,4
+8,19,male,Yes,1,8,A astronaut looking at earth from Pluto.,0.71614778,2,2,1,1.666666667,75.80482222,2.2,7,7,2.5,6.5,4,6.5,4.5
+9,40,male,No,1,9,A mystical doorway to an enchanted realm,0.65217525,3,2,2,2.333333333,79.36656738,3.625,4,7,4.5,6.5,6.5,3.5,7
+10,24,male,No,1,10,A moonlit forest of glowing jellyfish trees.,0.73922706,4,3,4,3.666666667,76.94475635,3.65,7,7,4,5,5.5,6,5.5
+11,45,female,No,1,11,cat flying over the moon,0.74854577,4,2,3,3,83.89704564,2.15,7,9,2.5,6,4.5,2.5,5
+13,37,female,No,1,13,A long walk in the park at night,0.70594347,1,1,2,1.333333333,68.14423544,2.675,7,5,5,6,4,5,6
+14,71,female,Yes,1,14,newborn baby bigger than parents,0.67128533,3,1,1,1.666666667,80.12474217,2.9375,6,12,3.5,6,5.5,6.5,6
+15,49,female,No,1,15,A book with a bite taken out of it,0.71488673,4,2,2,2.666666667,77.47487429,2.8,6,8,3.5,6,6.5,3.5,5.5
+16,26,female,No,1,16,A beast at the beach,0.70790428,2,2,2,2,66.05219727,1.925,9,9,1,4,5,3.5,6
+17,44,female,No,1,17,blue globe ocean key stars lock,0.72403491,4,2,3,3,76.78454167,2.8,4,8,5.5,6.5,6.5,7,5
+19,29,female,No,1,19,hazy daydream television program underwater ,0.78233147,5,3,4,4,85.22904162,2.7125,7,9,5.5,5.5,3.5,6,7
+20,36,female,No,1,20,A turtle smaller than a bird,0.66896808,2,2,1,1.666666667,77.62608353,2.7375,8,7,3.5,5.5,5,4.5,4.5
+21,50,male,Yes,1,21,The universe emerging from the mouth of a Black child.,0.74687767,5,2,2,3,68.78228592,2.725,6,11,4,7,7,7,5.5
+22,55,female,No,1,22,flower and dog under a tree,0.69979954,1,1,2,1.333333333,76.81490396,2.6,7,12,2,4,6.5,3,4
+23,52,male,No,1,23,A duck riding a lawnmower drinking a martini ,0.75109023,4,4,3,3.666666667,70.88300423,3.2375,5,11,1.5,6.5,7,3.5,4.5
+24,28,male,No,1,24,"urquoise, navy, seafoam, coral, sand",0.78212619,2,2,1,1.666666667,81.40750034,2.0125,4,9,2,5,6,7,6
+25,29,male,No,1,25,a snake longer than a river,0.6807583,5,4,3,4,72.42624926,2.775,6,6,1,5,7,3,6.5
+26,37,male,No,1,26,"Serene, vibrant, flowing, delicate, ethereal, whimsical, harmonious, captivating, dreamy",0.71307588,3,3,2,2.666666667,74.52767945,1.5875,4,10,2,5,6,7,6
+27,32,male,No,1,27,enchanted forest with glowing fireflies,0.70315141,2,2,3,2.333333333,76.81438824,3.4,8,7,3.5,6.5,5,6,3.5
+28,33,male,Yes,1,28,A cat and a dog kissing,0.64178753,2,1,1,1.333333333,66.77522021,2.975,7,8,2,5,2.5,4,6.5
+31,48,female,Yes,1,31,Hyena made of pink sugar,0.76415664,3,3,3,3,78.98380866,2.775,7,10,1,6,4,4.5,6
+32,50,male,No,1,32,monkey eating a rocket sitting in a rocker,0.73264736,3,2,2,2.333333333,85.11357293,3.2625,7,10,3,4.5,6,4.5,3.5
+33,31,female,No,1,33,tropical paradise over the ocean ,0.69529426,4,3,2,3,74.31994414,2.8,6,7,1.5,6.5,6.5,6.5,6.5
+34,48,female,No,1,34,giant doves eating pepperoni pizza,0.74979812,4,2,3,3,82.24049571,3.05,7,11,1.5,6.5,7,7,4
+35,40,female,No,1,35,a treat that is not a trick,0.70872647,1,1,1,1,75.79784727,2.675,4,11,2.5,7,6.5,6.5,7
+36,80,male,Yes,1,36,eagle flying through open window,0.75301278,2,1,2,1.666666667,73.82799075,2.8625,6,11,1.5,6.5,7,7,6
+38,36,male,No,1,38,A pizza as big as a car,0.70192415,4,2,3,3,88.69881129,2.65,6,11,1.5,4.5,6,5.5,2
+39,35,female,No,1,39,A dog's perspective of a cat.,0.69055826,3,2,2,2.333333333,71.29945748,2.575,7,6,4,5,6.5,5.5,4.5
+40,44,female,No,1,40,A field inside a baseball,0.63803297,5,4,4,4.333333333,73.02826955,2.65,7,9,1.5,7,6.5,4.5,4.5
+42,61,female,No,1,42,lazy dog park bench green,0.69465065,1,1,1,1,74.59465833,1.7,7,8,4,6.5,6.5,6.5,6
+43,41,male,No,1,43,Windy day in a Detroit suburb,0.69914436,2,2,3,2.333333333,75.43715359,2.725,6,9,1.5,4.5,3,1,3
+44,51,male,No,1,44,coupon for a spaceship ride to a giant birdcage,0.78650963,3,4,3,3.333333333,92.21145346,2.9625,6,11,3,4,3,5,5
+45,62,female,No,1,45,Fairies dancing in the forest around a fire,0.72023666,3,3,3,3,59.43323608,3.0875,6,9,7,6.5,7,7,6.5
+46,21,male,Yes,1,46,An ice cream cone on top of a mountain.,0.72035933,4,2,4,3.333333333,78.95849982,2.85,7,8,2,4,5,3.5,4
+47,27,male,No,1,47,Skyline of garden gnome city,0.71092832,3,3,4,3.333333333,88.67920414,2.975,9,11,4,5.5,4.5,2.5,4.5
+48,39,male,No,1,48,Camping a tent in the lush rainforest,0.70346463,2,1,3,2,77.14913953,2.9,5,6,4.5,6,6,4,5
+49,45,male,Yes,1,49,a gigantic cat spaceship flying through the solar system passing the earth,0.77344555,5,3,5,4.333333333,87.61066872,2.925,7,11,2,4,5,6,6
+50,44,male,No,1,50,The sky as viewed from above,0.68669087,2,1,1,1.333333333,83.8342746,2.875,7,12,1.5,2.5,5,6,6
+51,42,female,No,1,51,A shiny silver city,0.6410113,2,3,2,2.333333333,70.64618401,2.8375,6,6,3.5,4,6.5,3.5,5
+52,48,male,No,1,52,A fish drinking the ocean,0.69327802,4,3,4,3.666666667,82.14894004,2.725,7,10,2,4,4.5,2.5,6
+54,21,female,No,1,54,flower smaller then fish,0.70290405,3,2,2,2.333333333,72.28748273,2.6,8,6,4.5,5.5,4.5,6,7
+55,32,male,Yes,1,55,An orc wearing a modern day hoodie wearing earbuds,0.7930485,4,3,4,3.666666667,88.57830552,3,10,9,6,4.5,2,2,4
+57,34,female,No,1,57,A cat who looks like a dog,0.69789738,3,2,3,2.666666667,78.64341729,3.2,7,7,1,2.5,4,2.5,3
+58,28,female,No,1,58,A dream to make it big in Hollywood,0.72659493,2,2,2,2,77.98802044,2.2875,5,11,3.5,7,6,6.5,5
+60,57,male,No,1,60,a smokey dream about a former lover,0.77173519,3,4,5,4,88.23724792,2.475,8,12,3.5,6.5,4.5,7,7
+61,59,female,No,1,61,giant cashew nut glitter,0.77442253,3,3,3,3,78.61047018,3.1125,6,10,1,6,5,6,2
+62,35,male,No,1,62,city skyline during sunset,0.65655392,1,1,1,1,74.82222113,2.7875,5,6,2.5,6,6.5,5.5,5
+63,77,female,No,1,63,A garden with vegetables in it,0.65155238,1,2,2,1.666666667,68.64912801,2.5875,3,6,2,6,5.5,4.5,6.5
+64,58,male,Yes,1,64,A dog wearing a suit in an office.,0.69848234,4,2,3,3,93.29081745,2.5,7,11,5.5,7,7,6.5,6.5
+65,33,female,No,1,65,Worm eating cat eating world,0.68778139,5,2,2,3,77.05119178,2.75,8,10,5,5.5,6,4.5,5
+66,30,male,No,1,66,Wolf overlooking city,0.70324749,2,1,3,2,77.12447029,2.8875,9,8,5.5,6,5.5,4.5,7
+67,60,female,No,1,67,dark clouds over a shining lake,0.72640538,1,1,2,1.333333333,78.39734416,2.975,7,9,1.5,6.5,7,7,6
+68,38,female,No,1,68,A beetle napping in a comfortable rug,0.73704064,5,2,4,3.666666667,93.86711529,3.2125,9,10,4,6,5.5,5,7
+69,32,female,No,1,69,A life-size space heater with googly eyes,0.78907871,4,2,3,3,85.06744763,2.7125,7,10,1.5,6.5,5,4.5,6
+70,22,female,No,1,70,King kong jumping off empire state building,0.74094683,1,1,2,1.333333333,68.18705648,2.7375,9,6,3.5,5.5,5.5,6,5.5
+71,41,male,Yes,1,71,cat riding large 3 wheeled bicycle,0.69313532,4,3,1,2.666666667,76.77323685,3,7,11,6.5,6,7,6.5,6
+72,24,male,No,1,72,"Ocean, Serene, Horizon, Sun, Silhouette",0.63320595,1,1,1,1,72.97338091,2.525,4,4,3.5,3.5,3.5,3.5,5.5
+73,36,female,No,1,73,Snow covers the whole world.,0.74421436,1,1,2,1.333333333,71.4370404,2.7125,8,8,2,5.5,4,3.5,4.5
+74,36,male,Yes,1,74,True artist behind AI art,0.72943521,4,3,3,3.333333333,70.70052134,2.5125,8,10,1,4.5,5,3.5,6
+75,30,female,No,1,75,spaceship oil paints 1970 sci fi grim future scary dark,0.76750302,2,4,5,3.666666667,75.58694847,2.6375,5,9,3.5,3.5,5.5,4,5
+76,27,male,No,1,76,Black version of Naruto from anime,0.73037797,2,2,2,2,73.32540091,2.5375,5,5,4,4,4,5,3
+77,70,female,No,1,77,Traffic cones united in battle with cars.,0.74400592,5,5,5,5,90.82922815,2.775,7,11,3,6.5,5.5,5,6
+78,54,female,No,1,78,a city skyline of a city on the moon,0.68688178,4,4,4,4,80.46955421,3.1375,8,12,1,6.5,6,3.5,6.5
+79,64,female,No,1,79,A dog with all the colors of the rainbow.,0.72344041,3,2,3,2.666666667,70.81182124,2.6625,7,11,7,7,7,7,7
+81,43,male,Yes,1,81,A bear that is green,0.69773024,2,1,3,2,72.57019849,2.6375,4,10,6.5,7,7,7,7
+82,27,male,Yes,1,82,Santa Claus if he was from the Bronx,0.76101267,4,3,2,3,80.91582657,2.925,7,10,2,3.5,6,1.5,4.5
+83,35,male,No,1,83,A fiery phoenix rising from the ashes of a fallen city.,0.71885663,3,3,4,3.333333333,76.31342145,3.5875,7,6,3.5,7,6.5,6.5,6
+84,36,female ,Yes,1,84,Huge blue beams overshadowing the city,0.77256173,2,2,1,1.666666667,80.61795557,2.6875,3,6,4,6.5,6.5,6.5,6
+85,32,male,No,1,85,The sun swallowing the moon,0.64487505,2,2,3,2.333333333,70.70533378,2.75,2,11,3.5,3.5,4,3,3.5
+86,30,female,No,1,86,A pillow made out of cheese,0.73557377,5,3,2,3.333333333,81.67065904,3.0375,4,4,2,6,6.5,6.5,4.5
+87,48,female,No,1,87,"lyrics to ""Lover"" over Taylor Swift picture",0.76568979,3,3,4,3.333333333,72.79181459,2.5125,9,9,2,4.5,4,2,4.5
+88,52,male,No,1,88,"A pleasing combination or arrangement of different elements, creating a sense of unity and balance.",0.74430168,2,1,2,1.666666667,81.88825541,3.225,0,6,4,4,4,4,4
+89,50,male,Yes,1,89,Retro gas station on Saturn,0.72214931,3,4,3,3.333333333,82.39404922,2.65,4,9,2,2,5,1.5,6
+90,28,female,No,1,90,sunny farmland growing happy family living ,0.67356926,1,1,2,1.333333333,75.96816965,1.9625,6,4,4,4,4,4,4
+91,57,male,No,1,91,A car that runs a country,0.6750136,4,3,3,3.333333333,79.60375065,2.8375,8,10,4,4.5,6.5,7,5
+92,50,male,No,1,92,greyhound running in a field,0.64655542,2,1,1,1.333333333,90.70902648,2.5,9,11,2,4.5,2,4.5,4
+95,27,male,No,1,95,A dog running,0.63012737,2,1,1,1.333333333,74.7514636,2.5375,5,8,6,4,4.5,6,4
+96,51,male,Yes,1,96,lion wearing a fancy bow tie  holding a beer keg,0.76908022,3,2,2,2.333333333,75.07979678,3.3125,9,11,7,5,7,7,7
+97,66,female,No,1,97,A huge mouse holding a small kitten,0.68223649,5,2,2,3,78.56012129,2.9125,8,8,5.5,6.5,6.5,3.5,6.5
+98,29,female,No,1,98, a ball of experiences warped,0.71978593,5,3,3,3.666666667,83.14403125,3,7,7,4.5,5,5,4.5,4
+99,42,male,No,1,99,A donkey running in the snow ,0.70439315,2,2,2,2,84.3940922,3.2875,7,9,3,3.5,7,5.5,6.5
+100,36,male,No,1,100,guy falling through lava and water.,0.7253539,4,3,2,3,68.92921101,2.45,7,7,3.5,5,3.5,3.5,4.5
+102,66,female,No,1,102,ocean island sky space infinite,0.67058891,2,2,2,2,52.37244978,2.725,7,10,4,6,7,7,5.5
+103,55,female,No,1,103,"purple, wet, dusty, frown, smile, sick, beautiful, silver",0.73282522,4,3,3,3.333333333,77.70444825,2.55,8,6,4,4.5,6,3.5,5
+104,46,male,No,1,104,an elephant and a mouse having tea,0.68810421,4,2,2,2.666666667,80.22840534,2.9375,8,11,1.5,6.5,6,3.5,2.5
+105,50,male,Yes,1,105,a sky with more than one sun,0.71675998,3,3,3,3,71.71553451,2.1125,6,8,2,7,3.5,3,4
+106,65,female,No,1,106,A tree with roots that englobe the entire world.,0.78854609,3,2,2,2.333333333,78.62194904,2.8375,7,12,2.5,4,4.5,1,6
+107,46,male,No,1,107,A lighthouse guiding lost constellations through the night.,0.75218582,2,2,5,3,76.12778867,3.6625,4,8,2,4.5,5,7,4
+109,40,male,No,1,109,people as cars from the 1960s,0.70534557,5,4,3,4,79.167058,3.05,8,6,4,2,5.5,2,3.5
+110,54,male,No,1,110,ocean waves crashing into a wooden pier,0.71373934,3,2,4,3,88.33483584,2.8625,11,11,1,3.5,4.5,3.5,2.5
+111,34,female,No,1,111,The world through a childs eyes ,0.72108442,4,3,3,3.333333333,81.9694505,2.375,8,7,6,6.5,3.5,4.5,6.5
+112,67,male,No,1,112,a trader celebrating a winning trade set in a location that is anything but winning,0.74961197,5,3,2,3.333333333,60.38428914,2.9625,9,10,1.5,5,7,6,5
+113,39,male,Yes,1,113,A pilot panda flying on a big spaceship,0.70674759,3,2,2,2.333333333,76.68823948,2.475,7,10,2,5,5,2.5,3
+115,57,female,Yes,1,115,A fairy showing fairies how she makes fairy dust.,0.72551835,2,2,2,2,77.33390681,2.95,9,12,6,6.5,5,5.5,6.5
+116,57,female,No,1,116,a near catastrophic car chase that actually happened to Meghan and Harry berceuse they lied about the one in new york,0.82399827,1,1,1,1,74.95531963,3.2125,6,9,3.5,4,6.5,7,6.5
+117,45,male,Yes,1,117,A dragon flying a rocket made of bacon,0.7114653,4,4,3,3.666666667,69.75836725,2.7625,9,7,4,4,5.5,5.5,5
+118,41,male,No,1,118,The Big Dipper burns brighter than fire.,0.7920875,1,2,1,1.333333333,74.73304538,2.55,3,8,3.5,6.5,5,5,5.5
+119,50,male,No,1,119,A nike sneaker looking like a car,0.75425941,4,2,2,2.666666667,77.35921542,2.9875,5,10,4.5,4.5,7,5,6.5
+120,25,male,Yes,1,120,planet from a birds' eye view,0.72817034,1,2,1,1.333333333,76.57025774,2.85,8,10,3,6.5,4.5,6.5,6.5
+121,40,female,No,1,121,wild coyote looking as a dog on a soft sofa ,0.76342654,1,2,1,1.333333333,73.63088876,2.3125,6,8,2.5,4.5,6,4.5,4
+122,35,female ,No,1,122,A tree that towers over a mountain valley. ,0.69647282,1,1,1,1,71.90671627,2.3625,7,6,2,5.5,6,5,5.5
+123,60,male,Yes,1,123,the city never sleeps at night,0.7156204,2,2,2,2,62.4904485,2.65,7,9,3,6,4,4,5
+124,61,female,No,1,124,lightning bugs dancing in shadows,0.68807554,2,1,3,2,81.68974272,3.0375,8,10,6,6.5,6.5,6,4.5
+125,23,female,No,1,125,dog out in the rain ,0.69570053,1,1,1,1,77.23422568,2.6375,8,5,6,4.5,4,4.5,6
+127,34,female,Yes,1,127,"renaissance, camping, stars, fire, sunny",0.71223968,2,2,2,2,82.01428768,2.275,6,4,4,6,6,5,6.5
+129,43,female,Yes,1,129,a beach with cliffs and seagulls,0.70888907,2,1,2,1.666666667,76.21452578,2.5375,5,12,2,6,4,1.5,4
+130,44,female,No,1,130,a sunset made of cake,0.69856465,3,4,3,3.333333333,77.44706294,3.0875,5,10,3,6,7,6.5,7
+131,37,female,No,1,131,A leaf on the ground not the tree,0.72846347,2,1,1,1.333333333,73.97611904,2.7,6,8,3.5,7,6.5,5.5,5.5
+132,77,male,No,1,132,flowers sky clouds sunny,0.60221767,2,1,1,1.333333333,75.6046618,2.7625,6,11,3.5,6,4,6.5,4.5
+133,23,female,Yes,1,133,A solar system made out of fruits,0.76046509,4,3,3,3.333333333,81.86477173,3.2,10,10,1,3,4,3.5,6.5
+134,21,female,No,1,134,Bouquet of flowers made of human anatomy ,0.72694039,5,4,4,4.333333333,83.22137818,2.5875,10,9,2.5,4,5,1.5,3
+135,76,female,No,1,135,red city skyline at night,0.68976736,2,1,1,1.333333333,82.45867656,2.55,5,12,4.5,6.5,7,7,6.5
+136,67,female,No,1,136,musical notes from all styles of music,0.72485334,4,2,2,2.666666667,86.21631673,2.775,7,12,1.5,5,5,3,2
+137,77,male,No,1,137,"rocket, star, light",0.61217868,1,2,2,1.666666667,49.13207889,2.375,6,11,3,5,5,7,5
+138,44,male,No,1,138,"Building, metal, tall, windows, angular, black frame",0.70217407,1,1,1,1,72.58656749,2.725,3,10,3,3,6,6.5,2.5
+139,25,female,No,1,139,a keychain with a mac laptop on it,0.69889027,5,1,1,2.333333333,89.04304718,3.1,7,10,2,6.5,6,5,4
+140,48,male,Yes,1,140,Futuristic green city powered by mushroom mycelium,0.73818785,4,3,3,3.333333333,81.40527787,2.75,5,9,5.5,6,3.5,3,5
+141,63,male,Yes,1,141,norman rockwell style christmas scene,0.67924565,1,1,2,1.333333333,78.71643049,3.0375,5,8,4,2.5,4,3.5,4
+142,41,male,Yes,1,142,A dog that's bigger than it's owner,0.73145545,2,2,1,1.666666667,78.49548073,2.5125,6,8,6,6,6,6.5,7
+143,30,female,No,1,143,outside scenery with dark clouds and birds,0.71400476,1,1,1,1,80.50623423,2.7875,9,7,2.5,6,7,4.5,6
+145,36,female,No,1,145,A rainbow colored zebra,0.60060966,3,2,2,2.333333333,76.39601837,1.8875,7,5,2,3.5,4,1,4
+147,54,female,No,1,147,My eyes bigger than the moonlit sky,0.77092934,3,2,2,2.333333333,76.68765768,1.6875,7,6,7,7,7,3,6.5
+148,56,male,No,1,148,A fish swallowing a planet,0.65768594,5,3,3,3.666666667,75.98650333,2.9125,8,11,2,5,5.5,4,5.5
+150,45,female,No,1,150,brown dog that is playing in the flowers,0.75948036,1,1,1,1,74.65853322,3.0375,7,9,1,7,7,6.5,6
+151,28,female,No,1,151,a cucumber more curved than an anaconda,0.78092605,3,3,3,3,86.5360859,2.9375,2,9,1,2,3,4,5
+152,42,male,Yes,1,152,Luxury Soaking Sanctuary,0.59266019,2,1,2,1.666666667,73.82376481,2.2125,6,10,3,6.5,7,5.5,6
+153,43,male,Yes,1,153,man with parrot walking along industrial docks,0.76081491,2,1,1,1.333333333,90.05297657,2.825,9,10,4,6,5.5,4,6
+154,46,female,Yes,1,154,white stag in an alpine wilderness,0.73755091,1,1,1,1,78.86845987,3.175,6,11,3.5,5.5,5,6.5,6.5
+156,68,female,No,1,156,Double full rainbows reaching to the Earth,0.74230903,1,1,2,1.333333333,72.19786115,2.7375,7,8,4,4.5,6,5,6
+157,36,female,Yes,1,157,UNICORN DRINKING WINE WHILE RIDING A DRAGON WITH WINE MOUTH,0.71124983,5,4,5,4.666666667,82.7826228,2.8375,6,6,6,4,5.5,4.5,6
+158,35,male,No,1,158,a pug dog eating the universe,0.78607446,3,3,3,3,76.34288935,2.8,6,10,6,6,4,6,6
+159,50,female,No,1,159,a city inside a whale in the sea,0.69074285,3,4,3,3.333333333,60.49608751,2.7625,9,8,2,6,6,5,6
+161,30,male,No,1,161,people meeting their past selves,0.7656799,3,3,2,2.666666667,76.21011276,3.375,8,10,1,6.5,6.5,6.5,5
+162,45,female,No,1,162,A dog skiing down a slope,0.69995666,2,2,2,2,69.59451586,2.6,7,10,1.5,6.5,6,6.5,4.5
+164,39,male,Yes,1,164,a beautiful day in Paris,0.6620186,1,1,2,1.333333333,81.63704151,3.475,6,8,4,7,6.5,4.5,7
+165,25,male,No,1,165,a tennis ball that is colorful,0.7150318,3,1,2,2,81.35063097,2.3,8,8,5.5,6.5,6,6.5,6.5
+166,35,male,No,1,166,A pie in the sky,0.70881558,2,2,2,2,77.67117109,2.675,9,9,1.5,6.5,7,7,6.5
+167,25,male,No,1,167,River going through the forest,0.70970714,1,1,1,1,86.60097537,2.3,11,8,3.5,4,4.5,4.5,5.5
+168,40,male,No,1,168,Melting crocodile,0.53376979,3,4,3,3.333333333,72.02795928,3.1625,13,12,4,5,7,7,5
+169,37,male,No,1,169,rat eating some cheese at night,0.74415064,2,2,2,2,80.81683402,3.25,4,5,3,4.5,4.5,4.5,5
+170,39,male,No,1,170,A world within a world within another world.,0.59041023,4,4,3,3.666666667,79.22307294,2.8625,6,10,2.5,4,6,5,5
+171,60,female,No,1,171,open box tall forest trees,0.65747315,3,3,2,2.666666667,79.9038528,2.8375,6,8,2,6.5,6,6,5.5
+172,57,male,No,1,172,A sun lighting the solar system,0.67546594,1,2,2,1.666666667,NA,2.7375,4,8,3,6,5.5,7,6
+173,23,male,Yes,1,173,2 cows eating grass on moon,0.73202825,4,3,2,3,84.78035482,3.1625,11,8,6,5.5,6,5.5,6.5
+174,50,female,Yes,1,174,fluffy nuggets of charcoal,0.77080572,1,1,1,1,78.97099526,2.8,9,11,4,5,4,3,6
+175,28,male,No,1,175,A house for hill giants,0.73049611,2,2,3,2.333333333,76.30207627,2.7125,6,7,1.5,4,2.5,2,1.5
+176,44,male,No,1,176,alien ants on the moon,0.71017152,3,3,3,3,78.38153041,2.3625,9,8,5.5,6,6,6.5,5
+178,49,female,Yes,1,178,Strawberry fields with brightly colored Paisleys,0.6724667,3,3,2,2.666666667,77.1906568,2.35,4,10,3.5,7,6.5,7,7
+179,39,female,No,1,179,an underwater city filled with people,0.65585184,3,4,3,3.333333333,80.86224734,2.7125,7,7,4.5,6,5.5,6,4.5
+180,42,male,No,1,180,An unfortunate explosion of color in the night,0.74143297,3,2,2,2.333333333,88.2494412,3.1625,7,9,5.5,4,4,3.5,6
+182,40,female,No,1,182,Serenity Mystery Elegance Solitude Tranquility,0.70407391,2,2,2,2,79.67305573,2.85,5,6,1,6.5,5,5.5,3.5
+184,39,male,Yes,1,184,A Popsicle Melting in the sun,0.73857433,1,1,1,1,62.65893146,2.05,7,9,5.5,4,5,3.5,5
+186,35,male,No,1,186,galvanized towards the brighter future and continuity. ,0.76287997,2,2,2,2,79.74964737,3.175,5,7,4,6,6,6.5,5.5
+188,29,male,No,1,188,Baseball being pitched from a president,0.74568695,2,1,1,1.333333333,80.25741744,3.1125,7,10,1,7,7,4.5,7
+189,28,male,No,1,189,fat man is very quick,0.68480265,2,1,2,1.666666667,78.03577916,3.0125,6,9,4,4,4,4,4
+191,35,female,No,1,191,child's eye is the sun looking down on desert,0.77744454,4,2,4,3.333333333,75.9790114,2.6125,9,8,3.5,4.5,4.5,4,6.5
+193,40,male,No,1,193,"Haybale, Field, Deer, Sun, Tractor",0.75966007,2,1,2,1.666666667,63.96770768,2.5125,8,10,1,6,5.5,3.5,4
+195,58,female,No,1,195,man with a huge mowhawk,0.75249958,3,2,2,2.333333333,74.39626136,3.2625,6,7,6.5,7,7,6.5,4
+196,46,male,No,1,196,Nitrous oxide system,0.69039065,2,2,1,1.666666667,56.58742991,2.875,4,7,7,2.5,7,6.5,6.5
+197,30,male,No,1,197,Dog riding a motorcycle in space,0.71161473,3,3,2,2.666666667,73.56472775,3.0375,9,10,3,5,7,5,3
+198,43,male,Yes,1,198,"cat, cheese, truck, baseball, plastic",0.72273696,3,4,3,3.333333333,82.73319241,3.1,3,10,1,5,7,4.5,7
+199,40,female,No,1,199,The Leaning Eiffel Tower of Paris,0.77085644,2,2,2,2,80.25312965,2.9625,7,9,5,3,6.5,4,6.5
+200,31,male,No,1,200,Man standing over his fallen enemies on the battlefield,0.74669021,2,2,1,1.666666667,82.8017021,2.4875,6,7,1,5.5,5.5,6.5,1
+201,46,male,No,1,201,Blue and orange sunset in the rockies,0.70046711,1,1,2,1.333333333,82.23655529,2.7125,8,7,4,4.5,4.5,4.5,5.5
+202,56,male,No,1,202,A treasure of garbage was discovered by the vagrant,0.7324397,3,2,2,2.333333333,74.58658653,2.7,6,9,3,4,6.5,6.5,5.5
+203,39,female,No,1,203,the world in childrens hands,0.69304943,2,2,1,1.666666667,76.14057142,3.0375,8,8,6.5,5,5.5,7,6.5
+204,61,male,No,1,204,a diamond as big as the ritz,0.75277275,2,3,2,2.333333333,82.11053395,3.125,5,11,3,4,6,5,5
+207,34,female,No,1,207,A kayak as big as the sun.,0.73338997,3,2,2,2.333333333,74.8089653,1.9875,6,5,3,4.5,4.5,2.5,2.5
+209,47,male,No,1,209,a bridge between two cultural ideologies,0.73831707,3,3,3,3,81.018812,3.2375,8,11,3.5,4,6,6.5,4.5
+210,61,female,No,1,210,a model train made of marshmallows,0.78172272,3,2,2,2.333333333,80.61197943,3,5,11,4,7,7,6.5,7
+211,58,male,No,1,211,hockey game played underwater in the ocean,0.74053723,4,4,3,3.666666667,78.49445107,2.4875,7,9,3,5.5,5.5,5.5,5
+212,50,male,No,1,212,economic history dynamics with trees,0.68646276,3,4,4,3.666666667,77.0394669,3.1875,8,11,4,5,5.5,6,5.5
+213,70,male,Yes,1,213,a cactus garden in a swimming pool,0.63904059,3,2,3,2.666666667,85.95698031,3.2375,9,12,3,4.5,3,5,4.5
+215,33,other,Yes,1,215,Monopoly man dueling Mr. Peanut in Yugioh,0.80820864,3,4,4,3.666666667,80.19291466,2.65,5,8,1,2.5,3,2,7
+216,50,female,No,1,216,cat is stronger than a shark,0.69346666,4,3,3,3.333333333,81.35192035,3.2125,7,9,5,2.5,7,3,3.5
+217,30,male,No,1,217,A car driving on the moon.,0.727911,2,2,1,1.666666667,69.36975611,2.4125,8,7,1,7,5.5,2,3
+218,23,female,No,1,218,jousting in space with cows,0.73207712,5,4,3,4,71.24403123,2.1125,6,6,2,4.5,4,3,3.5
+220,33,male,No,1,220,Multi-eyed snarling wolf descending from the heavens.,0.78461856,3,2,2,2.333333333,80.01294828,3.1625,9,11,1,4.5,5.5,5.5,3.5
+221,64,female,No,1,221,a mountain with a valley and woods,0.64496136,1,1,1,1,68.67053544,2.1125,5,9,6,6,6,6.5,6.5
+222,32,male,No,1,222,small dog on a surfboard,0.73848987,2,2,2,2,80.54484036,2.025,8,8,4.5,4.5,5,6.5,4.5
+223,42,female,No,1,223,A cat wearing an apron and holding a spoon.,0.71508831,2,2,2,2,74.1618833,2.7125,4,9,3,4.5,3,2,5
+224,54,male,No,1,224,a world living inside a giant marble,0.70522493,2,3,2,2.333333333,81.23255691,2.8375,7,11,2,6,5.5,5,3.5
+227,35,male,No,1,227,Tranquil Twilight Whimsical Enchanted Mystical Luminous,0.75270909,1,2,2,1.666666667,74.46842375,2.9375,3,4,4,7,7,7,7
+230,64,male,Yes,1,230,glowing fireflies dance among enchanted cherry blossoms at twilight.,0.73510355,1,2,3,2,82.60250975,3.7875,6,6,3.5,6.5,5,6.5,6
+232,36,female,No,1,232,shimmering forest of neon-lit jellyfish,0.75208652,3,2,2,2.333333333,74.00100334,2.5875,8,12,6,6.5,6,6,5
+233,41,female,Yes,1,233,A banana bigger than a monkey,0.6721943,1,2,2,1.666666667,75.48921034,2.1875,4,7,1,5,6,4.5,6.5
+234,47,female,No,1,234,Futuristic city glows brightly in the darkness below the nebula,0.73239249,2,2,2,2,66.38836626,3.1625,3,11,5.5,6,7,7,7
+235,69,female,Yes,1,235,terrier dog running after a squirrel in the countryside,0.75838602,1,1,1,1,75.56258163,2.1625,4,9,2.5,6,5,5.5,3.5
+236,64,female,No,1,236,cat sitting on a chair,0.68186796,1,1,1,1,73.2047418,2.325,5,8,1.5,4,6.5,4.5,1
+237,55,female,Yes,1,237,A snowman riding a motorcycle in Paris        ,0.71571553,3,2,2,2.333333333,84.7067337,3.2,5,10,1.5,7,6.5,5.5,5.5
+240,42,female,No,1,240,a cat with butterfly wings,0.68717951,2,2,2,2,85.30516773,2.8375,9,11,7,6.5,7,6,5
+242,23,male,Yes,1,242,Tiny mouse living inside a shoe,0.74026251,2,2,2,2,71.07749234,2.8125,9,9,2,6,5.5,6.5,6
+244,28,female,No,1,244,Giant dog in space suit,0.72622961,2,2,2,2,83.07281112,2.925,7,10,2.5,4,6,3.5,4.5
+245,61,female,No,1,245,Bulldog riding a motorcyle,0.75985044,2,2,2,2,75.11503115,2.5625,5,8,5,6.5,6.5,7,7
+246,81,male,No,1,246,landscape with horrible color combinations,0.67899585,2,2,2,2,80.70330797,2.9,3,10,2.5,7,4,5,6
+247,70,male,No,1,247,a binary star system with a habitable planet,0.68814623,1,2,2,1.666666667,81.1154283,2.775,6,10,4,6.5,6.5,6,7
+248,24,male,No,1,248,River flowing upward into the night sky,0.72784901,2,2,3,2.333333333,89.20073436,2.95,11,8,2,4,4.5,4.5,5
+249,49,female,Yes,1,249,High heel pink shoes in the sand on the beach,0.74169004,3,2,1,2,79.91349243,2.875,7,8,3.5,6.5,7,7,7
+250,35,male,No,1,250,A car flying in the sky,0.72305083,2,2,2,2,74.71103782,2.8625,7,6,2,5,6.5,2,4
+251,58,female,No,1,251,a lion that looks like a saint bernard dog,0.74333024,2,2,2,2,77.62143802,3.1,6,6,2.5,5,6.5,5.5,4
+252,28,male,No,1,252,A car as comfy as a pillow,0.71750647,4,3,3,3.333333333,66.5729627,2.4375,9,5,2.5,5.5,6,4,3.5
+253,34,male,No,1,253,A skateboarder popping over the moon,0.77476275,3,2,2,2.333333333,85.05095594,2.2375,9,7,5.5,4.5,7,5.5,6.5
+254,40,male,No,1,254,Mystical Celestial Galactic Enigmatic Cosmic Nebulous,0.73006058,2,2,2,2,71.72263478,2.55,2,3,4,7,7,6.5,7
+255,19,other,No,1,255,everything but the kitchen sink,0.69738728,3,3,4,3.333333333,75.24807992,2.7375,7,7,2.5,5,5,4,3.5
+256,30,female,No,1,256,a slice of pizza the size of an elephant ,0.70981979,2,2,2,2,79.22144092,2.925,4,6,1,7,1,4,7
+257,30,male,No,1,257,Underwater city that is twice as large as New York,0.73667634,2,3,2,2.333333333,74.6567245,2.9125,8,7,6.5,7,6.5,7,5.5
+258,48,male,No,1,258,Cat eating ice cream. ,0.67994821,1,1,1,1,74.67549748,2.1875,4,11,4,5,6,6,5
+259,70,female,No,1,259,A river bending like a snake.,0.68486911,1,2,3,2,74.83039083,2.7875,7,9,7,7,7,7,6.5
+260,47,female,No,1,260,Mouse that could eat an elephant,0.72943962,2,1,1,1.333333333,70.77350567,2.9375,8,9,1.5,5.5,7,6.5,7
+262,50, female,No,1,262,a tornado carries off the capitol building,0.77475494,4,2,4,3.333333333,83.4983483,2.9625,6,11,5.5,7,6.5,5.5,7
+263,67,female,Yes,1,263,A house the size of California,0.70257908,2,2,3,2.333333333,65.70943857,2.75,6,10,1,7,5,6,4
+264,46,male,Yes,1,264,A cat surfing in a Tsunami,0.666592,3,2,2,2.333333333,74.79051245,2.8375,7,10,2,4,6,5,5.5
+265,33,female,No,1,265,the universe in our brains,0.66426045,4,2,2,2.666666667,73.51115811,2.95,9,7,3,4,2.5,1.5,5
+266,28,other,No,1,266,Cat taking over the city,0.7379638,3,2,3,2.666666667,70.42756407,2.0125,9,6,1,4,4,1,5.5
+267,41,female,No,1,267,Actions that speak louder than words.,0.70377392,1,3,2,2,83.47321073,2.85,5,11,3.5,6,4.5,6.5,5
+268,52,female,No,1,268,guitar in the sky,0.68772113,3,2,3,2.666666667,59.67876776,3.0125,8,10,4,6,6,5,4
+269,26,male,No,1,269,a dog posing on the beach,0.71261263,1,1,1,1,87.57116835,2.8875,9,9,3,3,5.5,6,4
+270,46,female,No,1,270,big leaf tiny forest creature,0.71470523,2,2,3,2.333333333,73.6637284,3.025,8,9,2,5,5.5,2.5,4.5
+271,34,male,No,1,271,a flea leaping over the moon,0.74442601,2,2,2,2,77.67258625,3.075,9,9,6,7,7,7,7
+273,22,female,No,1,273,Open prairie field beneath a starry sky,0.71164668,2,1,1,1.333333333,82.58691032,2.8875,8,6,1.5,6,3.5,1,5.5
+274,23,female,Yes,1,274,"Cat, nightstand, window, book, vase, morning light, curtains, countryside",0.72766435,1,1,1,1,92.03601011,3.3125,7,9,6.5,6.5,6,4.5,6
+275,37,male,Yes,1,275,A family of superhero robots,0.6801697,3,2,2,2.333333333,78.14996963,2.8875,9,11,3.5,5.5,4,1.5,4
+276,54,male,No,1,276,"cold, mountain, freezing, cabin, forest",0.640791,1,1,1,1,80.91629574,2.725,6,11,1,4.5,4.5,2.5,3.5
+277,28,male,Yes,1,277,Lonely girl standing in the rain,0.753892,2,1,1,1.333333333,72.30921572,2.95,6,10,2,2,5,7,6.5
+278,57,female,No,1,278,A tower larger than the Eiffel,0.77334946,3,1,1,1.666666667,66.24561804,2.3875,5,6,1,7,5.5,3.5,2.5
+280,39,male,No,1,280,an open field of grass,0.64503461,1,1,1,1,74.21728855,3.1,5,6,2,4.5,3,4.5,6
+282,42,female,No,1,282,A kitten plays with the world,0.74568975,4,1,3,2.666666667,74.78241488,2.9875,7,7,1,3,3.5,2.5,5.5
+283,58,male,No,1,283,A lake bigger than the ocean,0.71426392,3,4,2,3,74.07998334,2.975,4,11,4,4.5,4.5,5,5.5
+284,69,female,No,1,284,The contents of a Cat's Mind,0.7412594,4,3,3,3.333333333,80.40319344,3.025,7,9,3.5,6,7,6,5.5
+285,25,female,No,1,285,Mice chasing a cat,0.6276868,3,2,2,2.333333333,76.02245538,2.9125,9,5,4,4,5,2,2.5
+286,25,female,No,1,286,A mountain holding life in a book,0.69371897,5,3,3,3.666666667,69.84546695,2.8625,4,6,1.5,6,5.5,6,5.5
+287,56,male,No,1,287,I left my heart in San Francisco,0.70270699,3,2,3,2.666666667,72.35716681,2.675,4,10,4.5,6,7,7,5
+288,47,male,No,1,288,My ego is a pig with a silk hat,0.73542363,3,2,2,2.333333333,86.20420893,2.55,8,10,5,5,6,6,7
+289,65,female,No,1,289,"blue, zoo, weather, family, holiday",0.70536709,2,1,1,1.333333333,81.31283589,2.0375,6,12,6.5,7,6.5,6,5
+290,71,male,No,1,290,Out of the mouth of babes.,0.73089367,5,2,2,3,75.679512,2.6875,3,9,3.5,6,6,6,6
+292,60,female,No,1,292,a male medieval barista,0.74143839,4,2,3,3,78.89884877,2.9375,6,11,6,4,4.5,3.5,7
+293,25,female,No,1,293,urban fantasy landscape with creatures,0.66686606,3,4,4,3.666666667,74.98508596,2.5875,6,8,1,4,7,3.5,7
+294,39,female,Yes,1,294,An intelligent house that is eating a bowl of rice,0.73769432,5,4,4,4.333333333,77.49923461,3.1375,6,10,1,6.5,6.5,1,6
+295,57,female,No,1,295,creativity represented by a robot with empty eye sockets,0.7549566,4,2,3,3,79.72504885,3.0375,10,11,1,5.5,7,4,4
+296,25,male,No,1,296,Macbook Pro over the rainbow,0.78778225,3,2,2,2.333333333,73.38071831,2.5125,6,8,3,3.5,2.5,3,3.5
+297,62,female,No,1,297,A doe and two fawns,0.70761293,1,1,1,1,50.62136153,2.6375,8,10,4,6.5,7,7,6.5
+298,44,male,No,1,298,trees that fly to the end of time,0.74677485,3,4,4,3.666666667,81.19595948,2.975,9,9,1,6.5,5,5,4.5
+299,42,female,No,1,299,a baby kitten's imaginary friend,0.71737593,3,2,3,2.666666667,80.1822704,2.4375,5,4,1,6,3,2.5,4
+300,54,female,No,1,300,Life is bigger than a bowl of cherries.,0.74558592,2,1,2,1.666666667,75.07107219,3.0875,3,5,6,6,5.5,5,4
+301,42,male,No,1,301,red color apple with a small bite.,0.72013587,1,1,1,1,66.89714456,1.525,5,4,4,4,3,4,4
+302,25,male,No,1,302,your head is too big for your body,0.72512591,2,1,1,1.333333333,75.43152372,2.025,7,9,2,4.5,6,4.5,4
+303,31,female,No,1,303,"Large, blue, sea, creature, underwater",0.66242921,2,2,4,2.666666667,76.66404336,2.725,6,8,4,3,4,2,6
+304,59,female,No,1,304,big ocean waves,0.59274066,1,2,3,2,55.24745144,3.15,4,8,5.5,5.5,7,7,4
+305,53,female,No,1,305,Plant that looks like a person,0.73188496,3,2,4,3,75.43495939,2.7,7,10,2.5,4,7,4,6
+306,40,male,No,1,306,Serene Twilight Whimsical Mystical Ethereal Enchanted,0.73451018,1,1,3,1.666666667,72.30817124,3.5,4,4,4,7,7,7,7
+308,63,male,No,1,308,Serene Verdant Tranquil Lush Scenic Idyllic,0.72142047,1,1,1,1,79.68371983,3.425,4,4,4,7,7,7,7
+309,50,female,No,1,309,A herd of horses running through a mountain meadow and splashing through water.,0.73356986,1,1,1,1,78.12536827,3.075,7,10,1.5,6,5.5,5.5,6
+310,51,male,No,1,310,"Trees , bushes, flowers, animals, mushrooms, a river, and a rainbow ",0.7131061,3,3,2,2.666666667,67.75118772,2.5875,7,8,5,5.5,5.5,4,7
+311,67,female,No,1,311,Take flight on a melody.,0.691064,3,3,3,3,77.07337819,2.65,5,11,2.5,6.5,7,7,6
+312,54,female ,No,1,312,fall nature animals brisk  colors ,0.67013085,2,2,3,2.333333333,65.56417147,2.4375,4,7,1.5,4.5,5.5,3,3.5
+313,23,male,No,1,313,"An ethereal nebula emanates serenity and mystery, casting a whimsical radiance over a tranquil harmony",0.79014868,1,1,2,1.333333333,82.64703902,3.725,7,6,2,4,6,6.5,4
+314,29,male,Yes,1,314,"Cloudy night, large moon in background, colorful galaxy background",0.71324009,2,2,2,2,88.2789384,2.725,9,10,2,5.5,6,7,4.5
+315,29,female,Yes,1,315,snowy mountain town at night with stars in the sky,0.7346127,1,1,3,1.666666667,81.38119447,3.0125,8,8,2.5,3.5,7,6,7
+316,53,female,No,1,316,planet smaller than an ant,0.70964867,4,3,2,3,82.16684533,2.875,5,8,2.5,7,7,4,6
+317,22,female,Yes,1,317,haunted house surrounded by forest,0.68547857,1,1,2,1.333333333,74.98330041,2.875,8,7,5,7,7,6.5,7
+318,55,female,No,1,318,An asian toddler sitting in an oversized wooden chair.,0.75780535,1,1,1,1,77.75462751,2.3625,5,9,2.5,7,6.5,4.5,4.5
+319,32,male,Yes,1,319,A bubble bath that is on a roof.,0.72477448,4,1,3,2.666666667,70.39747643,2.475,8,10,4,5,6,4,6
+320,49,female,No,1,320,A cellphone larger than the earth,0.76033038,3,3,2,2.666666667,76.55135056,2.9125,7,8,1.5,6.5,6.5,2.5,6.5
+321,40,female,No,1,321,African Lion sitting in the light of the moon. ,0.75106001,1,2,2,1.666666667,81.04427006,2.675,7,11,1.5,5.5,4,4,6.5
+322,26,female,No,1,322,Serene Enigmatic Solitude Ethereal Whimsical,0.72516239,2,2,2,2,71.67653747,3.4625,6,9,5.5,4.5,4,5,6
+323,23,female,No,1,323,a bug wearing a goofy outfit,0.67658103,5,3,2,3.333333333,84.01870587,2.8,7,8,1,4,4.5,4,5.5
+324,50,female,Yes,1,324,Snakes inside of a jar of pickle juice setting on a wooden table,0.77075833,4,2,2,2.666666667,84.34835825,2.6,7,7,5.5,6.5,5,3,6.5
+325,38,female,No,1,325,waterfall at the edge of the city,0.70028383,2,2,3,2.333333333,72.09181935,2.275,4,5,2.5,7,4,5.5,7
+326,36,male,No,1,326,A haunted castle surrounded by bats and ghosts.,0.71751124,2,1,2,1.666666667,75.06873168,3.3,4,12,5.5,5.5,7,6.5,7
+327,27,female,Yes,1,327,a sea monster that lives in a man-made lake,0.73859912,4,2,3,3,80.90883229,3.1125,8,11,5.5,6,3,5,6.5
+328,64,female,No,1,328,"Bright, many colors, prism style, sparkles, shines, glitters.",0.67638451,2,2,2,2,54.04106293,2.1875,4,5,7,6,5.5,6,6.5
+329,65,male,No,1,329,John Coltrane's peace,0.70701665,2,2,3,2.333333333,71.56180378,2.2875,4,9,3,7,5.5,4.5,5.5
+330,26,male,No,1,330,A rock that is alive and has feelings,0.73784792,3,2,3,2.666666667,81.44602793,3.0375,6,10,5.5,7,7,7,7
+331,53,female,No,1,331,a table with Washington D.C. on top,0.73873633,2,2,2,2,87.29774283,3.125,8,11,1,7,6.5,4,5.5
+332,39,male,No,1,332,a zebra with six legs,0.67023814,2,2,2,2,85.59289133,3.225,9,11,1,4,7,3.5,5.5
+333,41,male,No,1,333,Jesus walking on water with the sun in the background,0.72292841,2,1,1,1.333333333,75.44994088,3.05,6,6,4,7,7,6,5
+335,26,other,Yes,1,335,"futuristic city, urban decay, with multiple moons in the sky",0.74407744,2,2,2,2,77.42900373,2.325,7,6,2.5,4.5,3.5,4,6
+336,59,female,No,1,336,A yellow banana is better than a brown banana,0.70644754,3,1,3,2.333333333,74.88256136,2.475,7,10,4,7,7,6.5,6
+338,35,male,No,1,338,Can with a garbage island behind it.,0.73829728,4,3,3,3.333333333,68.24411026,2.5875,10,5,6.5,4,6.5,7,4
+339,70,male,No,1,339,riding a big round ball,0.69833171,3,3,2,2.666666667,79.62563409,2.9125,8,10,1,5.5,6,6,4.5
+340,47,female,No,1,340,beautiful eccentric eyes,0.6602425,3,2,2,2.333333333,76.64921724,2.5875,4,11,1,4,4,1,7
+342,58,female,Yes,1,342,a person smaller than a cockroach in a cupboard,0.76658011,4,3,4,3.666666667,80.19125971,2.875,5,9,5,6.5,7,6,5.5
+344,33,male,Yes,1,344,a shark on the moon having a disco party,0.74941123,5,5,5,5,83.15328441,3.05,7,8,2,7,7,4,7
+345,25,male,No,1,345,Galaxy donut dancing with nature,0.77108389,4,3,3,3.333333333,82.51783777,2.8875,6,4,4,6.5,7,6.5,4.5
+346,45,female,Yes,1,346,a tree growing bright gumdrops,0.73043287,2,2,2,2,70.79940339,2.9375,6,7,4,6,6,6,5.5
+347,33,female,No,1,347,beauty is in the eye of the beholder.,0.72597337,3,3,3,3,74.62602545,2.2625,6,6,5,4.5,3,6,5
+348,25,male,No,1,348,georgia in the gaint peach ,0.7375322,1,2,3,2,73.33665636,2.4375,6,9,4.5,6,6,4.5,6.5
+349,28,female,Yes,1,349,a colorful victorian lamp on a table with 3 apples ,0.74816358,1,1,2,1.333333333,83.62472103,2.775,8,8,4.5,5.5,5,4.5,5.5
+350,42,female,No,1,350,A ball bouncing around town ,0.70150381,3,3,2,2.666666667,73.63796628,2.4875,4,6,1.5,6,6,4,4
+351,81,male,No,1,351,flowers growiing wild; gentle stream; bright sunshine; birds; picnic basket; young couple,0.75966519,2,2,3,2.333333333,76.29956922,2.95,7,7,2.5,7,5,6.5,4.5
+352,51,other,Yes,1,352,somnambulistic raccoon gas station attendant,0.83113015,4,4,4,4,90.2950483,2.925,6,10,2,2.5,4,2,6
+353,25,female,No,1,353,The bee is bigger than the beehive.,0.75773352,3,2,2,2.333333333,77.41572428,2.7125,4,6,3,4,3.5,3.5,4.5
+354,35,male,No,1,354,A calm wind for meditation.,0.67954475,3,2,2,2.333333333,80.3003824,1.3375,3,6,3.5,7,6.5,7,6.5
+355,35,male,No,1,355,A star that shines brighter than the moon,0.72546816,1,1,2,1.333333333,77.98051625,2.8125,7,8,5.5,7,7,7,6.5
+357,48,female,No,1,357,Pink flowers fashion glitter girl happy,0.68259716,1,2,2,1.666666667,71.91029599,2.4,7,6,5,6,5.5,7,6.5
+358,51,female,No,1,358,A frog looks up at the bottom of a well.,0.75015795,4,2,3,3,70.07453711,2.6625,6,10,3,6.5,7,3.5,6.5
+360,50,female,No,1,360,my life is spiraling,0.69331563,2,2,3,2.333333333,65.10988722,2.775,7,10,2,4.5,6.5,3,3
+361,36,male,No,1,361,A giant moon on Jupiter with a city inside it.,0.70403731,3,5,3,3.666666667,74.47093197,3.5,10,5,5.5,4,6.5,7,6.5
+362,65,female,No,1,362,mountains on a cloud with rain falling,0.68965519,2,3,3,2.666666667,81.37396798,2.475,4,8,1.5,6.5,3,1,7
+363,46,female,No,1,363,Three different generations of women around a rotating planet,0.72568411,4,2,2,2.666666667,79.98832454,3.3875,7,7,1.5,6,6.5,4,6
+364,50,female,No,1,364,"nothing, air, open, page, white",0.72951353,1,3,2,2,76.2557922,2.475,5,6,3.5,5,7,4.5,6
+365,69,female,No,1,365,small red self-driving car with clowns in the back,0.79230231,3,3,2,2.666666667,78.81809349,2.35,6,10,4,7,7,7,5.5
+366,29,male,No,1,366,A green bear floating above the planet,0.75629759,3,2,3,2.666666667,79.28937109,3.175,5,7,1,6.5,6.5,5,6
+367,42,female,No,1,367,Simple and elegant design abd form.,0.68167514,1,2,2,1.666666667,78.35264005,2.9625,7,10,3.5,7,7,7,5
+368,37,male,No,1,368,pigs digging underground tunnels,0.57075465,4,4,3,3.666666667,88.87203916,2.675,9,7,4,6,5,3.5,7
+369,56,female,No,1,369,"empty , white, space, zero , open ",0.65692008,1,2,2,1.666666667,76.16893759,2.1125,3,5,4,6,5,7,7
+370,30,male,No,1,370,A giraffe wearing a galaxy as a scarf.,0.73631752,2,2,3,2.333333333,83.34643608,3.6375,6,11,5,6,4.5,5.5,5.5
+372,31,male,Yes,1,372,the entire world captured in the mind of a man ,0.74272764,4,4,3,3.666666667,72.42330653,1.35,7,8,2,6.5,6,6,3.5
+373,46,female,No,1,373,cat and dog walking together holding an umbrella,0.72201252,2,2,2,2,81.88925242,2.875,8,9,7,4,4,4,7
+374,27,female,Yes,1,374,ghost flying a black kite,0.68839568,2,1,1,1.333333333,81.89756029,2.75,10,8,2,6,5.5,3,3
+377,41,male,No,1,377,Certificate of learning in the form of an iPad ,0.74102074,2,1,1,1.333333333,75.25637948,2.4625,6,8,6,4.5,5,4,4.5
+378,49,female,No,1,378,A diamond bigger than a Mountain,0.67710477,3,2,2,2.333333333,72.68862164,2.775,6,9,7,6.5,4,4,6
+379,38,female,Yes,1,379,purple and pastels cloudscape raining pearls,0.70726532,3,2,3,2.666666667,83.28843978,2.2875,4,6,1.5,7,6.5,7,7
+380,50,female,No,1,380,Chicago frezes in the cold of its winds.,0.75611675,3,2,2,2.333333333,72.60447702,2.3625,7,6,5,6.5,5.5,6.5,6.5
+381,52,male,No,1,381,hands larger than donald trump,0.70136267,3,3,1,2.333333333,89.65412732,2.375,7,9,7,7,7,7,7
+382,45,female,Yes,1,382,"entire universe in a glass jar, brillant light",0.78916532,4,2,2,2.666666667,80.27001421,2.6125,4,6,6,4.5,5.5,5.5,5.5
+383,36,male,No,1,383,5 caluculators playing soccer against 5 pencils in a stadium,0.78114539,4,3,3,3.333333333,76.68279629,2.8,9,11,6,6,6.5,5.5,5.5
+2,54,female,Yes,2,387,blueberry round and green as the moon,0.736698031,4,2,3,3,88.42622133,3.375,7,11,3,7,6.5,7,6
+3,34,female,No,2,388,Tall mountains overlooking the ocean.,0.681409597,1,2,2,1.666666667,77.25468522,2.4625,6,9,2.5,5.5,5,3,4.5
+5,75,female,Yes,2,390,pirate city automobile chair surfboard ,0.753485024,3,2,3,2.666666667,84.10266646,3,5,12,2.5,5.5,4.5,4.5,4.5
+6,37,male,No,2,391,A chocolate man walks through candy cane land ,0.743295074,3,3,2,2.666666667,90.43564138,2.8875,4,10,1,5,4,2,4
+7,62,male,Yes,2,392,create a new picture of a flower,0.69168365,1,1,1,1,80.25003587,2.4625,4,7,5,5,5,5,5.5
+8,19,male,Yes,2,393,A book holding the secrets of the universe.,0.725023985,3,2,1,2,75.80482222,2.2,7,7,2.5,6.5,4,6.5,4.5
+9,40,male,No,2,394,Vibrant jellyfish lighting up a neon coral reef.,0.734523177,2,2,2,2,79.36656738,3.625,4,7,4.5,6.5,6.5,3.5,7
+11,45,female,No,2,396,bird brighter than the sun,0.711877763,2,2,3,2.333333333,83.89704564,2.15,7,9,2.5,6,4.5,2.5,5
+13,37,female,No,2,398,The sound of the wind blowing and waves crashing,0.707514226,1,2,2,1.666666667,68.14423544,2.675,7,5,5,6,4,5,6
+14,71,female,Yes,2,399,Sun truly yellow at noon,0.684377313,1,1,1,1,80.12474217,2.9375,6,12,3.5,6,5.5,6.5,6
+15,49,female,No,2,400,a small black hole in the sky ,0.736280859,3,2,4,3,77.47487429,2.8,6,8,3.5,6,6.5,3.5,5.5
+16,26,female,No,2,401,A lion in a bowl of spaghetti,0.653753281,4,2,2,2.666666667,66.05219727,1.925,9,9,1,4,5,3.5,6
+17,44,female,No,2,402,wizard piano purple galaxy music,0.662736595,4,2,3,3,76.78454167,2.8,4,8,5.5,6.5,6.5,7,5
+18,23,male,Yes,2,403,Ants living happily on the scalp and fur of a wooly mammoth,0.784264803,3,2,2,2.333333333,81.44003552,2.625,9,10,2.5,4.5,4,6.5,6.5
+19,29,female,No,2,404,popstar on stage touching hands with fans,0.758752286,2,2,2,2,85.22904162,2.7125,7,9,5.5,5.5,3.5,6,7
+20,36,female,No,2,405,The sky darker than coal,0.745045781,3,1,2,2,77.62608353,2.7375,8,7,3.5,5.5,5,4.5,4.5
+22,55,female,No,2,407,woman on a beach with a book,0.667034268,1,1,1,1,76.81490396,2.6,7,12,2,4,6.5,3,4
+24,28,male,No,2,409," lavender, blush, mint, baby blue, lemon",0.606542885,2,2,3,2.333333333,81.40750034,2.0125,4,9,2,5,6,7,6
+25,29,male,No,2,410,a pumpkin smaller than a baby,0.674973905,3,1,2,2,72.42624926,2.775,6,6,1,5,7,3,6.5
+26,37,male,No,2,411," Bold, dynamic, energetic, striking, powerful, expressive, fierce, unconventional, rhythmic",0.558587193,3,3,3,3,74.52767945,1.5875,4,10,2,5,6,7,6
+27,32,male,No,2,412,a peaceful meadow at sunrise,0.656973183,4,1,3,2.666666667,76.81438824,3.4,8,7,3.5,6.5,5,6,3.5
+28,33,male,Yes,2,413,A man smaller than a grape,0.67693007,1,2,1,1.333333333,66.77522021,2.975,7,8,2,5,2.5,4,6.5
+32,50,male,No,2,417,two people fishing for compliments in a zoo,0.746721268,3,4,2,3,85.11357293,3.2625,7,10,3,4.5,6,4.5,3.5
+33,31,female,No,2,418,sunset on the beach over the sea,0.6997177,5,1,2,2.666666667,74.31994414,2.8,6,7,1.5,6.5,6.5,6.5,6.5
+34,48,female,No,2,419,kickboxing butterflies in a shopping mall ,0.755484581,1,5,2,2.666666667,82.24049571,3.05,7,11,1.5,6.5,7,7,4
+35,40,female,No,2,420,a big house made of glass,0.697511256,5,2,3,3.333333333,75.79784727,2.675,4,11,2.5,7,6.5,6.5,7
+36,80,male,Yes,2,421,cruise ship flying through cloudy sky,0.756242275,2,3,3,2.666666667,73.82799075,2.8625,6,11,1.5,6.5,7,7,6
+38,36,male,No,2,423,An asteroid approaching planet Earth,0.596123815,4,2,3,3,88.69881129,2.65,6,11,1.5,4.5,6,5.5,2
+39,35,female,No,2,424,What an average woman sees in the mirror.,0.760807812,2,2,4,2.666666667,71.29945748,2.575,7,6,4,5,6.5,5.5,4.5
+40,44,female,No,2,425,A city in a cloud,0.628466189,2,4,2,2.666666667,73.02826955,2.65,7,9,1.5,7,6.5,4.5,4.5
+41,53,male,Yes,2,426,A football player with rockets on his feet,0.735791326,4,2,2,2.666666667,81.77155689,3.1125,7,10,6,6,5.5,6,6
+42,61,female,No,2,427,happy camper nature revolving stream,0.772166193,4,2,3,3,74.59465833,1.7,7,8,4,6.5,6.5,6.5,6
+43,41,male,No,2,428,Silence in a New York Subway train,0.724116147,4,1,2,2.333333333,75.43715359,2.725,6,9,1.5,4.5,3,1,3
+45,62,female,No,2,430,Woman sitting bedroom mirror candle dark,0.726801813,2,2,3,2.333333333,59.43323608,3.0875,6,9,7,6.5,7,7,6.5
+46,21,male,Yes,2,431,The world's largest library for the world's largest book.,0.732187152,2,2,2,2,78.95849982,2.85,7,8,2,4,5,3.5,4
+50,44,male,No,2,435,A zoomed-in view of the ocean,0.756856918,4,1,2,2.333333333,83.8342746,2.875,7,12,1.5,2.5,5,6,6
+51,42,female,No,2,436,One face that shines like many,0.744109452,1,3,2,2,70.64618401,2.8375,6,6,3.5,4,6.5,3.5,5
+53,34,male,Yes,2,438,cool art piece creation display,0.702997506,5,4,3,4,78.73360682,3.45,3,0,4.5,3,6,2.5,5
+54,21,female,No,2,439,books wider then a bridge,0.722314477,4,3,4,3.666666667,72.28748273,2.6,8,6,4.5,5.5,4.5,6,7
+55,32,male,Yes,2,440,A screaming yam sitting on the beach at night,0.782593489,3,2,2,2.333333333,88.57830552,3,10,9,6,4.5,2,2,4
+56,47,male,No,2,441,THEY FIGHT LIKE CATS AND DOGS,0.67492044,4,2,4,3.333333333,75.96820295,3.3,9,10,1,5,6,6,1
+57,34,female,No,2,442,A fruit salad made out of vegetables,0.702430785,3,1,3,2.333333333,78.64341729,3.2,7,7,1,2.5,4,2.5,3
+58,28,female,No,2,443,Paris the city of love in a giant red heart,0.745263815,1,2,2,1.666666667,77.98802044,2.2875,5,11,3.5,7,6,6.5,5
+59,30,other,No,2,444,Larger white space tall nothing renders,0.753500879,3,2,2,2.333333333,77.8497786,3.475,11,12,4,5.5,3,3.5,6
+60,57,male,No,2,445,ashes from the fireplace swirling like a mushroom cloud,0.740995347,4,3,3,3.333333333,88.23724792,2.475,8,12,3.5,6.5,4.5,7,7
+61,59,female,No,2,446,purple lobster dream nightfall stars frame,0.753766775,4,1,2,2.333333333,78.61047018,3.1125,6,10,1,6,5,6,2
+62,35,male,No,2,447,a deer in a meadow,0.59300226,3,1,2,2,74.82222113,2.7875,5,6,2.5,6,6.5,5.5,5
+63,77,female,No,2,448,two animals playing in a mud hole,0.69313997,2,2,1,1.666666667,68.64912801,2.5875,3,6,2,6,5.5,4.5,6.5
+64,58,male,Yes,2,449,A suburban swimming pool filled with roiling lava.,0.728500187,3,2,2,2.333333333,93.29081745,2.5,7,11,5.5,7,7,6.5,6.5
+65,33,female,No,2,450,coconut hammer island margarita,0.684266567,4,3,2,3,77.05119178,2.75,8,10,5,5.5,6,4.5,5
+66,30,male,No,2,451,A lion with egypt in mouth,0.640518069,3,4,3,3.333333333,77.12447029,2.8875,9,8,5.5,6,5.5,4.5,7
+67,60,female,No,2,452,summer breeze blowing Jack's beanstalk,0.774039805,5,2,3,3.333333333,78.39734416,2.975,7,9,1.5,6.5,7,7,6
+68,38,female,No,2,453,Hands holding hands beneath a rainbow,0.708902836,3,2,2,2.333333333,93.86711529,3.2125,9,10,4,6,5.5,5,7
+69,32,female,No,2,454,"A man surfing on a skateboard, wearing a skater outfit",0.728954256,3,1,2,2,85.06744763,2.7125,7,10,1.5,6.5,5,4.5,6
+71,41,male,Yes,2,456,man holding earth-shaped stressball in his hand,0.806073666,2,1,2,1.666666667,76.77323685,3,7,11,6.5,6,7,6.5,6
+72,24,male,No,2,457,"Adventure, Mountains, Sunset, Exploration, Freedom",0.629768789,2,2,2,2,72.97338091,2.525,4,4,3.5,3.5,3.5,3.5,5.5
+73,36,female,No,2,458,The weather is raining cats and dogs.,0.712518394,3,3,3,3,71.4370404,2.7125,8,8,2,5.5,4,3.5,4.5
+74,36,male,Yes,2,459,A sea of trees engulfing a castle,0.722171485,2,1,2,1.666666667,70.70052134,2.5125,8,10,1,4.5,5,3.5,6
+75,30,female,No,2,460,flowers florals in space with moons and stars,0.724177301,3,2,3,2.666666667,75.58694847,2.6375,5,9,3.5,3.5,5.5,4,5
+77,70,female,No,2,462,Lobsters displaying arrogance at fancy restaurant,0.745369613,4,4,2,3.333333333,90.82922815,2.775,7,11,3,6.5,5.5,5,6
+78,54,female,No,2,463,graveyard ghosts having a Halloween feast,0.709563851,2,2,2,2,80.46955421,3.1375,8,12,1,6.5,6,3.5,6.5
+79,64,female,No,2,464,Every nationality in one classroom,0.70856005,3,2,3,2.666666667,70.81182124,2.6625,7,11,7,7,7,7,7
+80,39,male,No,2,465,Dark sky yellow tiger hidden,0.680034995,2,1,2,1.666666667,80.02514967,2.125,8,4,3,6,5.5,4,3
+81,43,male,Yes,2,466,A person with four legs,0.659786284,4,3,2,3,72.57019849,2.6375,4,10,6.5,7,7,7,7
+82,27,male,Yes,2,467,Skibidi Toilet masterpiece,0.770468652,4,4,2,3.333333333,80.91582657,2.925,7,10,2,3.5,6,1.5,4.5
+83,35,male,No,2,468,A swirling galaxy inside a teardrop-shaped glass bottle.,0.773262203,4,2,2,2.666666667,76.31342145,3.5875,7,6,3.5,7,6.5,6.5,6
+84,36,female ,Yes,2,469,Heavy rain flowing from the moon,0.699397087,4,2,2,2.666666667,80.61795557,2.6875,3,6,4,6.5,6.5,6.5,6
+86,30,female,No,2,471,A cat the size of the moon,0.715240836,2,2,1,1.666666667,81.67065904,3.0375,4,4,2,6,6.5,6.5,4.5
+87,48,female,No,2,472,picture of child with grandparents in background,0.692769885,1,1,2,1.333333333,72.79181459,2.5125,9,9,2,4.5,4,2,4.5
+88,52,male,No,2,473,"n exciting and unusual experience, often involving risk and exploration. Example: Going on a mountain hiking adventure was a dream come true for the nature enthusiasts",0.790745437,3,3,5,3.666666667,81.88825541,3.225,0,6,4,4,4,4,4
+89,50,male,Yes,2,474,A shark swimming in the sky,0.709927619,4,2,4,3.333333333,82.39404922,2.65,4,9,2,2,5,1.5,6
+90,28,female,No,2,475,sunny skies playground kids laughing having fun,0.706997454,1,1,2,1.333333333,75.96816965,1.9625,6,4,4,4,4,4,4
+91,57,male,No,2,476,A baloon that is a great philosopher,0.736804783,5,4,3,4,79.60375065,2.8375,8,10,4,4.5,6.5,7,5
+92,50,male,No,2,477,waterfall flowing out of the moon into sun,0.721547008,4,3,3,3.333333333,90.70902648,2.5,9,11,2,4.5,2,4.5,4
+93,58,male,No,2,478,A mouse larger than a block of cheese,0.715629876,1,2,2,1.666666667,72.95827866,2.875,6,10,6,7,7,7,7
+94,61,male,No,2,479,Trees that change color in the light,0.734665394,2,2,3,2.333333333,80.89086005,2.7375,6,8,3,4.5,3.5,3.5,6
+95,27,male,No,2,480,A girl sitting,0.661031485,2,1,5,2.666666667,74.7514636,2.5375,5,8,6,4,4.5,6,4
+96,51,male,Yes,2,481,A goat standing on the wing of a fighter jet,0.749865711,4,2,3,3,75.07979678,3.3125,9,11,7,5,7,7,7
+97,66,female,No,2,482,a Jewish person and a Muslim embracing,0.671418011,2,1,4,2.333333333,78.56012129,2.9125,8,8,5.5,6.5,6.5,3.5,6.5
+98,29,female,No,2,483,blast from the past in the city,0.71139735,3,1,3,2.333333333,83.14403125,3,7,7,4.5,5,5,4.5,4
+99,42,male,No,2,484,A cloud low in the skyline over water,0.742809415,3,2,2,2.333333333,84.3940922,3.2875,7,9,3,3.5,7,5.5,6.5
+100,36,male,No,2,485,astrounaut chimp surfing in space on a guitar,0.783047915,5,3,4,4,68.92921101,2.45,7,7,3.5,5,3.5,3.5,4.5
+101,20,male,No,2,486,Eye-catching in many colors,0.738635659,4,3,3,3.333333333,85.2793547,2.4125,4,4,4,6,6,6,6
+102,66,female,No,2,487,cave creatures prehistoric ferocious scales,0.623362124,3,3,2,2.666666667,52.37244978,2.725,7,10,4,6,7,7,5.5
+103,55,female,No,2,488,"mind, body, hair, floor, table, hat, rose",0.773224056,5,4,3,4,77.70444825,2.55,8,6,4,4.5,6,3.5,5
+104,46,male,No,2,489,glass walls and wooden doors,0.657699943,2,2,2,2,80.22840534,2.9375,8,11,1.5,6.5,6,3.5,2.5
+105,50,male,Yes,2,490,an ocean contaminated by nuclear waste,0.692178786,3,3,2,2.666666667,71.71553451,2.1125,6,8,2,7,3.5,3,4
+106,65,female,No,2,491, People living on the rings of planet like Saturn.,0.747807324,4,5,4,4.333333333,78.62194904,2.8375,7,12,2.5,4,4.5,1,6
+107,46,male,No,2,492,A cityscape where skyscrapers are giant tree trunks.,0.768651664,3,3,4,3.333333333,76.12778867,3.6625,4,8,2,4.5,5,7,4
+108,23,male,Yes,2,493,plant with big bug on sky,0.723779857,2,1,2,1.666666667,82.96824766,3.0375,7,6,5.5,4,5,4,5.5
+109,40,male,No,2,494,a view of inside the body if it were a mechanical,0.764459133,5,3,3,3.666666667,79.167058,3.05,8,6,4,2,5.5,2,3.5
+112,67,male,No,2,497,a farm that specializing in growing humans and other mammals with a setting sun,0.75349015,5,5,3,4.333333333,60.38428914,2.9625,9,10,1.5,5,7,6,5
+113,39,male,Yes,2,498,An octopus opening a doorway to a new world,0.699186265,5,2,3,3.333333333,76.68823948,2.475,7,10,2,5,5,2.5,3
+114,42,male,No,2,499,Enchanted jungle at midnight.,0.656817138,1,2,3,2,76.59245023,2.8,5,1,3,5.5,6.5,4.5,5.5
+115,57,female,Yes,2,500,A bull frog in the arena.,0.72411114,4,3,3,3.333333333,77.33390681,2.95,9,12,6,6.5,5,5.5,6.5
+116,57,female,No,2,501,a tree with 20 birds building a nest highrise,0.734428227,3,3,2,2.666666667,74.95531963,3.2125,6,9,3.5,4,6.5,7,6.5
+117,45,male,Yes,2,502,Giant ice cubes with beer inside them chilling,0.754764736,2,2,1,1.666666667,69.75836725,2.7625,9,7,4,4,5.5,5.5,5
+118,41,male,No,2,503,Cows should eat cornbread instead of grass.,0.753456175,4,4,2,3.333333333,74.73304538,2.55,3,8,3.5,6.5,5,5,5.5
+119,50,male,No,2,504,A human with a planet head,0.667475224,4,2,1,2.333333333,77.35921542,2.9875,5,10,4.5,4.5,7,5,6.5
+120,25,male,Yes,2,505,crocodile riding a motorcycle,0.665811121,3,2,2,2.333333333,76.57025774,2.85,8,10,3,6.5,4.5,6.5,6.5
+121,40,female,No,2,506,sunlight going through clouds and lake ,0.731888235,1,1,3,1.666666667,73.63088876,2.3125,6,8,2.5,4.5,6,4.5,4
+122,35,female ,No,2,507,A car that has wheels the size of a elephant ,0.745881557,2,2,2,2,71.90671627,2.3625,7,6,2,5.5,6,5,5.5
+123,60,male,Yes,2,508,Procrastiantion is a thief of time,0.783734024,5,4,2,3.666666667,62.4904485,2.65,7,9,3,6,4,4,5
+124,61,female,No,2,509,river rippling windy kite day,0.658854485,2,2,3,2.333333333,81.68974272,3.0375,8,10,6,6.5,6.5,6,4.5
+125,23,female,No,2,510,kite flying in the sky,0.674741089,1,1,3,1.666666667,77.23422568,2.6375,8,5,6,4.5,4,4.5,6
+126,61,female,No,2,511,Huge Red birds with flag decorated wings,0.706238806,4,3,4,3.666666667,82.17617625,1.775,3,7,4,7,7,7,7
+127,34,female,Yes,2,512,"green, frog, lake, river, toad, lilypond ",0.740331411,1,1,3,1.666666667,82.01428768,2.275,6,4,4,6,6,5,6.5
+128,32,female,No,2,513,A lion protecting it's cubs,0.664021552,1,1,2,1.333333333,66.38484101,2.9,6,6,1.5,7,7,4.5,7
+129,43,female,Yes,2,514,a sailboat in the ocean just off shore,0.74461174,1,1,2,1.333333333,76.21452578,2.5375,5,12,2,6,4,1.5,4
+130,44,female,No,2,515,bicycle that dances with cats,0.723849177,3,2,2,2.333333333,77.44706294,3.0875,5,10,3,6,7,6.5,7
+131,37,female,No,2,516,a fallen bulding in a sea of skylines,0.741368353,2,2,2,2,73.97611904,2.7,6,8,3.5,7,6.5,5.5,5.5
+132,77,male,No,2,517,rain ocean waves boat net,0.672130346,3,1,2,2,75.6046618,2.7625,6,11,3.5,6,4,6.5,4.5
+133,23,female,Yes,2,518,A tree growing underneath a mountain,0.663671672,3,3,4,3.333333333,81.86477173,3.2,10,10,1,3,4,3.5,6.5
+135,76,female,No,2,520,yellow teddy bears at sea,0.734575212,3,3,3,3,82.45867656,2.55,5,12,4.5,6.5,7,7,6.5
+136,67,female,No,2,521,domestic cats at home in a library of classics,0.754302204,2,2,3,2.333333333,86.21631673,2.775,7,12,1.5,5,5,3,2
+137,77,male,No,2,522,A world of food for everyone,0.683898568,3,3,2,2.666666667,49.13207889,2.375,6,11,3,5,5,7,5
+138,44,male,No,2,523,"Cat, furry, large, spotted, jumping, ",0.67492491,3,1,2,2,72.58656749,2.725,3,10,3,3,6,6.5,2.5
+139,25,female,No,2,524,a world with green sky and blue grass,0.6314798,2,2,3,2.333333333,89.04304718,3.1,7,10,2,6.5,6,5,4
+141,63,male,Yes,2,526,A family of gnomes eating thanksgiving dinner,0.728076756,2,2,2,2,78.71643049,3.0375,5,8,4,2.5,4,3.5,4
+142,41,male,Yes,2,527,A tiny pumpkin on a shelf,0.689571381,1,1,1,1,78.49548073,2.5125,6,8,6,6,6,6.5,7
+143,30,female,No,2,528,beautiful sunny day along the lake,0.691177309,1,1,2,1.333333333,80.50623423,2.7875,9,7,2.5,6,7,4.5,6
+144,50,female,Yes,2,529,Dog with a hat in a car on a windy day,0.707761109,2,1,2,1.666666667,77.17635759,3,6,12,4,5.5,5.5,6,7
+145,36,female,No,2,530,A rainy Saturday at the park,0.706537902,1,1,2,1.333333333,76.39601837,1.8875,7,5,2,3.5,4,1,4
+146,58,female,No,2,531,A cat ready for Halloween,0.7283687,2,1,2,1.666666667,54.181606,2.5625,7,7,5.5,5.5,5.5,5,6
+147,54,female,No,2,532,My hair is softer than silk,0.718191147,3,1,1,1.666666667,76.68765768,1.6875,7,6,7,7,7,3,6.5
+148,56,male,No,2,533,A squid melded with a mobius strip,0.760669708,4,3,2,3,75.98650333,2.9125,8,11,2,5,5.5,4,5.5
+149,50,female,No,2,534,a car that is bigger than a bus,0.706331551,2,1,2,1.666666667,71.95156458,3.0375,5,6,6.5,6.5,7,7,6
+151,28,female,No,2,536,a bottle bigger than the empire state building,0.779437661,2,2,2,2,86.5360859,2.9375,2,9,1,2,3,4,5
+152,42,male,Yes,2,537,mountain wave cloud,0.584275782,2,2,5,3,73.82376481,2.2125,6,10,3,6.5,7,5.5,6
+153,43,male,Yes,2,538,view of a river from a moving train,0.706794381,2,1,3,2,90.05297657,2.825,9,10,4,6,5.5,4,6
+154,46,female,Yes,2,539,siamese cat sleeping under a christmas tree,0.742873013,1,1,2,1.333333333,78.86845987,3.175,6,11,3.5,5.5,5,6.5,6.5
+155,63,male,No,2,540,cat is on a pillow of silk,0.718202949,1,1,2,1.333333333,77.88708909,3.1125,6,9,1,7,5,7,7
+156,68,female,No,2,541,Bright sunny windy day on the beach with only southbound geese present,0.751483381,2,1,3,2,72.19786115,2.7375,7,8,4,4.5,6,5,6
+157,36,female,Yes,2,542,CAT DRESSED LIKE A SHARK LOOKING IN A FISH TANK,0.743465364,2,2,3,2.333333333,82.7826228,2.8375,6,6,6,4,5.5,4.5,6
+158,35,male,No,2,543,a skeleton that lives in a pumkin making pumkin pie,0.767459869,2,1,2,1.666666667,76.34288935,2.8,6,10,6,6,4,6,6
+159,50,female,No,2,544,cat in space playing the piano,0.745462835,4,3,3,3.333333333,60.49608751,2.7625,9,8,2,6,6,5,6
+160,38,female,No,2,545,turles surfing on a wave ,0.739945471,3,2,2,2.333333333,74.08118606,2.8,7,9,3.5,3.5,5.5,4,5.5
+161,30,male,No,2,546,a sandcastle large enough to house a family,0.721284389,3,2,2,2.333333333,76.21011276,3.375,8,10,1,6.5,6.5,6.5,5
+162,45,female,No,2,547,A house on the lake during spring,0.724026024,1,1,3,1.666666667,69.59451586,2.6,7,10,1.5,6.5,6,6.5,4.5
+164,39,male,Yes,2,549,the Earth spinning on its axis and giving off trails of magic rainbows,0.778247595,3,2,2,2.333333333,81.63704151,3.475,6,8,4,7,6.5,4.5,7
+166,35,male,No,2,551,A human with a wolve's face,0.677941501,3,2,1,2,77.67117109,2.675,9,9,1.5,6.5,7,7,6.5
+167,25,male,No,2,552,Fish swimming in the ocean,0.64696759,1,2,2,1.666666667,86.60097537,2.3,11,8,3.5,4,4.5,4.5,5.5
+168,40,male,No,2,553,Blanket to the sky,0.715079606,4,3,4,3.666666667,72.02795928,3.1625,13,12,4,5,7,7,5
+169,37,male,No,2,554,a plumber eating a pizza at home,0.73091948,1,1,2,1.333333333,80.81683402,3.25,4,5,3,4.5,4.5,4.5,5
+170,39,male,No,2,555,The cycle of life in reverse.,0.697841704,5,5,3,4.333333333,79.22307294,2.8625,6,10,2.5,4,6,5,5
+171,60,female,No,2,556,cafe sunset boot ink pen notebook,0.704463661,3,1,2,2,79.9038528,2.8375,6,8,2,6.5,6,6,5.5
+172,57,male,No,2,557,A large cat stalking a beaver,0.681250334,2,1,2,1.666666667,NA,2.7375,4,8,3,6,5.5,7,6
+173,23,male,Yes,2,558,8 headed fish eating each tentacle of an octopus,0.752660632,4,2,2,2.666666667,84.78035482,3.1625,11,8,6,5.5,6,5.5,6.5
+174,50,female,Yes,2,559,silly cat who ate the sun,0.774950027,4,3,4,3.666666667,78.97099526,2.8,9,11,4,5,4,3,6
+175,28,male,No,2,560,the pill that solved the world,0.724098444,4,5,3,4,76.30207627,2.7125,6,7,1.5,4,2.5,2,1.5
+176,44,male,No,2,561,sharks flying a hot air balloon,0.716552913,4,4,2,3.333333333,78.38153041,2.3625,9,8,5.5,6,6,6.5,5
+177,34,female,No,2,562,Joggers running around a mice maze.,0.729454875,3,4,2,3,72.86331341,2.7875,5,7,4,4.5,5.5,5,4
+178,49,female,Yes,2,563,Bright green walking trees with human expressions on their faces,0.754210353,3,3,2,2.666666667,77.1906568,2.35,4,10,3.5,7,6.5,7,7
+179,39,female,No,2,564,stairs that lead to the subway station underground,0.708928347,1,1,2,1.333333333,80.86224734,2.7125,7,7,4.5,6,5.5,6,4.5
+180,42,male,No,2,565,darkest shadows brought to light,0.694267452,3,3,3,3,88.2494412,3.1625,7,9,5.5,4,4,3.5,6
+181,41,male,Yes,2,566,worlds worst cookbook,0.677765191,3,2,1,2,77.47660659,2.725,6,9,4,3.5,6,4.5,3.5
+182,40,female,No,2,567,Vigor Harmony Exploration Luminosity Connection,0.710539937,3,4,4,3.666666667,79.67305573,2.85,5,6,1,6.5,5,5.5,3.5
+183,34,female,No,2,568,a garden where everything is in rainbows,0.728835404,3,3,5,3.666666667,76.67126656,3.425,4,11,4,5.5,2.5,4,6.5
+184,39,male,Yes,2,569,A raccoon in the trash,0.751403391,2,1,3,2,62.65893146,2.05,7,9,5.5,4,5,3.5,5
+185,33,male,Yes,2,570,two rats in a dress,0.697914958,2,2,2,2,79.85259766,2.975,6,7,2.5,5,6.5,4,6
+186,35,male,No,2,571,very calm dog that runs a massive race,0.740391493,2,2,3,2.333333333,79.74964737,3.175,5,7,4,6,6,6.5,5.5
+187,22,male,No,2,572,Man with super powers glowing,0.637520909,3,2,2,2.333333333,60.66679082,2.5875,3,6,3.5,3,4.5,5,3.5
+190,21,female,Yes,2,575,A beehive that is rainbow prisms ,0.758956134,4,3,2,3,83.32096557,3.4375,10,7,6,6.5,5.5,4,7
+191,35,female,No,2,576,the universe brewing in a witch's cauldron,0.769651294,3,2,3,2.666666667,75.9790114,2.6125,9,8,3.5,4.5,4.5,4,6.5
+192,32,male,No,2,577,decluttering of the city,0.755727351,2,3,4,3,77.92192721,2.7875,7,10,7,3.5,7,7,6
+193,40,male,No,2,578,"Forest, Deer, Leaves, Blue Sky, Clouds",0.67912966,1,1,2,1.333333333,63.96770768,2.5125,8,10,1,6,5.5,3.5,4
+195,58,female,No,2,580,cats having fun playing with a toy,0.710313797,1,1,2,1.333333333,74.39626136,3.2625,6,7,6.5,7,7,6.5,4
+197,30,male,No,2,582,Bananas having a go cart race,0.722344875,3,3,3,3,73.56472775,3.0375,9,10,3,5,7,5,3
+198,43,male,Yes,2,583,"robot, communist, exercise, giant, yogurt",0.768977463,4,4,2,3.333333333,82.73319241,3.1,3,10,1,5,7,4.5,7
+199,40,female,No,2,584,Raining Cats and Dogs from the View of a Hurricane,0.753307521,4,2,3,3,80.25312965,2.9625,7,9,5,3,6.5,4,6.5
+200,31,male,No,2,585,Food laid out for all the guests at home.,0.731041849,1,1,2,1.333333333,82.8017021,2.4875,6,7,1,5.5,5.5,6.5,1
+201,46,male,No,2,586,Dinosaur crushing a monster truck,0.67455703,4,2,2,2.666666667,82.23655529,2.7125,8,7,4,4.5,4.5,4.5,5.5
+202,56,male,No,2,587,A devastating tsunami of potato chips destroyed the coastal villages,0.759133339,4,3,4,3.666666667,74.58658653,2.7,6,9,3,4,6.5,6.5,5.5
+203,39,female,No,2,588,fruit growing in a rainy garden,0.685501516,1,2,4,2.333333333,76.14057142,3.0375,8,8,6.5,5,5.5,7,6.5
+204,61,male,No,2,589,a nightingale singing in berkeley squasre,0.792423129,2,1,3,2,82.11053395,3.125,5,11,3,4,6,5,5
+205,28,male,Yes,2,590,John Cena in Baldurs gate in a classic style,0.795474946,3,2,2,2.333333333,75.85072812,2.325,7,7,3.5,7,5,5.5,4
+207,34,female,No,2,592,A cat smaller than a beetle.,0.691816926,2,1,2,1.666666667,74.8089653,1.9875,6,5,3,4.5,4.5,2.5,2.5
+208,31,male,No,2,593,an aquarium in my bedroom,0.691855788,2,1,2,1.666666667,78.82510342,3.275,8,10,4.5,4,5,3.5,5
+209,47,male,No,2,594, a lifes journey through time,0.664605558,4,4,4,4,81.018812,3.2375,8,11,3.5,4,6,6.5,4.5
+210,61,female,No,2,595,a red car fashioned out of feathers,0.759343922,4,2,2,2.666666667,80.61197943,3,5,11,4,7,7,6.5,7
+211,58,male,No,2,596,flowers growing upside down in a snow globe,0.739035606,2,2,2,2,78.49445107,2.4875,7,9,3,5.5,5.5,5.5,5
+212,50,male,No,2,597,sea shells by the sea shore,0.681323946,2,1,2,1.666666667,77.0394669,3.1875,8,11,4,5,5.5,6,5.5
+213,70,male,Yes,2,598,a German shepherd dog playing bagpipes,0.744110465,3,2,2,2.333333333,85.95698031,3.2375,9,12,3,4.5,3,5,4.5
+214,57,male,No,2,599,black as a piece of coal.,0.685374379,1,1,1,1,73.54216334,2.75,2,5,7,5.5,3.5,3,5
+216,50,female,No,2,601,flowers grow from the sky,0.714239478,4,3,5,4,81.35192035,3.2125,7,9,5,2.5,7,3,3.5
+217,30,male,No,2,602,The sun falling into the ocean.,0.688266039,2,1,2,1.666666667,69.36975611,2.4125,8,7,1,7,5.5,2,3
+218,23,female,No,2,603,hot air balloons in the ocean with mermaids riding,0.742658854,4,3,3,3.333333333,71.24403123,2.1125,6,6,2,4.5,4,3,3.5
+219,40,male,No,2,604,Mountains and a lake at dusk.,0.700412333,1,1,2,1.333333333,76.16450049,2.8375,8,9,6.5,5,7,7,7
+220,33,male,No,2,605,Homunculus made of dirt and dried grass.,0.763669491,3,3,2,2.666666667,80.01294828,3.1625,9,11,1,4.5,5.5,5.5,3.5
+221,64,female,No,2,606,"concrete , city, people, skyline",0.634647787,2,1,2,1.666666667,68.67053544,2.1125,5,9,6,6,6,6.5,6.5
+222,32,male,No,2,607,small boat inside a banana ,0.738847077,4,2,3,3,80.54484036,2.025,8,8,4.5,4.5,5,6.5,4.5
+223,42,female,No,2,608,A dragon wearing a witch hat and holding a wand.,0.717303395,2,2,2,2,74.1618833,2.7125,4,9,3,4.5,3,2,5
+224,54,male,No,2,609,how things look from being in someone else's eyes,0.781432569,3,3,5,3.666666667,81.23255691,2.8375,7,11,2,6,5.5,5,3.5
+225,49,female,Yes,2,610,Lake in the fall under the stars.,0.71563369,1,1,3,1.666666667,69.78668762,2.875,8,9,2,4,6,2,2.5
+226,77,male,No,2,611,chicken or egg,0.575057626,2,1,3,2,81.6696869,1.95,6,6,5,6,6.5,5.5,4.5
+227,35,male,No,2,612,Contemporary Electrifying Lively Vibrant Metropolis Kaleidoscopic,0.765053511,2,3,4,3,74.46842375,2.9375,3,4,4,7,7,7,7
+228,29,male,No,2,613,A nice picnic without gravity,0.711423635,4,4,3,3.666666667,87.68519152,2.8625,9,11,3,4,4,3.5,4
+229,45,male,No,2,614,Angry cat terrorizes neighborhood dogs,0.660185039,2,2,3,2.333333333,75.94414789,2.875,5,9,4,4,6,3.5,1.5
+230,64,male,Yes,2,615,magic tea party under a mushroom canopy in the forest.,0.757462323,3,3,3,3,82.60250975,3.7875,6,6,3.5,6.5,5,6.5,6
+231,39,female,No,2,616,dark beautiful sorceress calling down lightning,0.782696187,2,2,3,2.333333333,83.30349694,3.35,8,12,1.5,6,4,5,4.5
+232,36,female,No,2,617,cityscape made of musical instruments,0.764895618,3,2,2,2.333333333,74.00100334,2.5875,8,12,6,6.5,6,6,5
+233,41,female,Yes,2,618,a fish tank in a television,0.663733959,3,2,3,2.666666667,75.48921034,2.1875,4,7,1,5,6,4.5,6.5
+234,47,female,No,2,619,Bigfoot hides from hunters in the forest,0.751322389,2,2,2,2,66.38836626,3.1625,3,11,5.5,6,7,7,7
+235,69,female,Yes,2,620,people walking toward church that has large church bell in view,0.757887363,1,1,3,1.666666667,75.56258163,2.1625,4,9,2.5,6,5,5.5,3.5
+236,64,female,No,2,621,bird perched on a tree branch,0.711358607,1,1,2,1.333333333,73.2047418,2.325,5,8,1.5,4,6.5,4.5,1
+238,24,female,No,2,623,a window into the soul of man,0.717830181,5,3,4,4,78.41725163,3.2875,11,10,2,7,4.5,2.5,5
+239,28,female,No,2,624,A clown that is gigantic,0.696975946,2,3,3,2.666666667,73.15717457,2.55,9,7,1.5,6,4,2,4.5
+240,42,female,No,2,625,helicopters that look like flying eels,0.751477599,4,4,3,3.666666667,85.30516773,2.8375,9,11,7,6.5,7,6,5
+241,34,male,Yes,2,626,praying mantis dueling with toothpick swords on a waterlilly,0.786611319,4,3,2,3,81.04193615,2.7875,5,8,3,5.5,6.5,5,6
+242,23,male,Yes,2,627,Sad man watching the boats drift down the canal,0.769979715,1,1,2,1.333333333,71.07749234,2.8125,9,9,2,6,5.5,6.5,6
+244,28,female,No,2,629,Potato eating a turnip in space,0.767653644,4,3,2,3,83.07281112,2.925,7,10,2.5,4,6,3.5,4.5
+245,61,female,No,2,630,The world at peace in the palm of a hand,0.740138412,3,2,1,2,75.11503115,2.5625,5,8,5,6.5,6.5,7,7
+246,81,male,No,2,631,an inside out face without the organs,0.778713584,4,2,1,2.333333333,80.70330797,2.9,3,10,2.5,7,4,5,6
+247,70,male,No,2,632,an idyllic beach with the ocean slowly dissolving on the horizon,0.784625471,1,1,2,1.333333333,81.1154283,2.775,6,10,4,6.5,6.5,6,7
+248,24,male,No,2,633,Lone skyscraper in a serene countryside,0.682707965,3,2,3,2.666666667,89.20073436,2.95,11,8,2,4,4.5,4.5,5
+249,49,female,Yes,2,634,Black and yellow bird flying in the sky with pink clouds around it,0.74418062,1,1,2,1.333333333,79.91349243,2.875,7,8,3.5,6.5,7,7,7
+250,35,male,No,2,635,A tree with black leaves,0.696294546,1,1,2,1.333333333,74.71103782,2.8625,7,6,2,5,6.5,2,4
+251,58,female,No,2,636,Clouds that look like a bouquet of daisies,0.764390647,3,2,2,2.333333333,77.62143802,3.1,6,6,2.5,5,6.5,5.5,4
+252,28,male,No,2,637,A river as tasty as chocolate.,0.729034066,2,3,2,2.333333333,66.5729627,2.4375,9,5,2.5,5.5,6,4,3.5
+253,34,male,No,2,638,A surfer riding a log into the sunset,0.723381102,3,2,2,2.333333333,85.05095594,2.2375,9,7,5.5,4.5,7,5.5,6.5
+254,40,male,No,2,639,Majestic Remote Pristine Wilderness Solitude Rugged,0.532176375,1,1,3,1.666666667,71.72263478,2.55,2,3,4,7,7,6.5,7
+255,19,other,No,2,640,the cat is out of the bag,0.714100599,1,1,1,1,75.24807992,2.7375,7,7,2.5,5,5,4,3.5
+256,30,female,No,2,641,a mini sized rainbow colored dinosaur ,0.675506711,2,2,1,1.666666667,79.22144092,2.925,4,6,1,7,1,4,7
+258,48,male,No,2,643,Grass growing on a rock. ,0.628444314,1,1,1,1,74.67549748,2.1875,4,11,4,5,6,6,5
+259,70,female,No,2,644,A tree climbing into the sky.,0.720137596,3,3,5,3.666666667,74.83039083,2.7875,7,9,7,7,7,7,6.5
+260,47,female,No,2,645,The great summer catsup tidal wave,0.748113751,3,3,3,3,70.77350567,2.9375,8,9,1.5,5.5,7,6.5,7
+261,25,female,No,2,646,Think bigger than a city,0.710368037,4,5,4,4.333333333,80.1614888,2.6875,6,8,2.5,6.5,6,6.5,5.5
+263,67,female,Yes,2,648,A barrel of colorful frogs,0.675259411,3,2,2,2.333333333,65.70943857,2.75,6,10,1,7,5,6,4
+264,46,male,Yes,2,649,A giant garden gnome come to life,0.744920731,2,2,2,2,74.79051245,2.8375,7,10,2,4,6,5,5.5
+265,33,female,No,2,650,a whole lifetime in a blink,0.691818357,4,4,4,4,73.51115811,2.95,9,7,3,4,2.5,1.5,5
+266,28,other,No,2,651,Dog flying a spaceship,0.687761188,2,2,2,2,70.42756407,2.0125,9,6,1,4,4,1,5.5
+267,41,female,No,2,652,"The hen (yes, hen) is mightier than the sword.",0.784831464,4,2,2,2.666666667,83.47321073,2.85,5,11,3.5,6,4.5,6.5,5
+268,52,female,No,2,653,dog surfing on a board,0.691832602,2,2,1,1.666666667,59.67876776,3.0125,8,10,4,6,6,5,4
+269,26,male,No,2,654,clocks running out of time over a lake,0.766945302,4,4,4,4,87.57116835,2.8875,9,9,3,3,5.5,6,4
+270,46,female,No,2,655,sunset water reflection boat infinity,0.709244132,3,2,3,2.666666667,73.6637284,3.025,8,9,2,5,5.5,2.5,4.5
+271,34,male,No,2,656,monkeys dancing disco in a theme park,0.703218341,2,3,2,2.333333333,77.67258625,3.075,9,9,6,7,7,7,7
+272,35,female,No,2,657,A fly on a plane,0.621067226,4,3,3,3.333333333,76.9008124,3.0125,7,8,3,4,4,3,4
+273,22,female,No,2,658,Rainy city view from a cafe window,0.720311105,1,1,4,2,82.58691032,2.8875,8,6,1.5,6,3.5,1,5.5
+274,23,female,Yes,2,659,"manor, gate, stone, pine tree, banner, storm, gray",0.711397171,2,1,3,2,92.03601011,3.3125,7,9,6.5,6.5,6,4.5,6
+275,37,male,Yes,2,660,A collection of ocean creatures traveling in space,0.724516571,3,2,4,3,78.14996963,2.8875,9,11,3.5,5.5,4,1.5,4
+276,54,male,No,2,661,"park, children, balloon, ice cream, wagon",0.707274437,1,1,2,1.333333333,80.91629574,2.725,6,11,1,4.5,4.5,2.5,3.5
+277,28,male,Yes,2,662,Park filled with small dogs,0.737905264,1,1,1,1,72.30921572,2.95,6,10,2,2,5,7,6.5
+278,57,female,No,2,663,Beach smaller than the ocean,0.721292436,4,4,3,3.666666667,66.24561804,2.3875,5,6,1,7,5.5,3.5,2.5
+280,39,male,No,2,665,a group of young boys,0.605508089,1,1,1,1,74.21728855,3.1,5,6,2,4.5,3,4.5,6
+281,38,male,No,2,666,The city was covered with color.,0.701034427,2,2,3,2.333333333,78.43364926,3,8,6,6,6,5.5,6,5
+282,42,female,No,2,667,flying through the hot summer,0.733996153,3,3,4,3.333333333,74.78241488,2.9875,7,7,1,3,3.5,2.5,5.5
+284,69,female,No,2,669,Appealing Barbecue for Vegetarians and Vegans,0.690415323,1,1,3,1.666666667,80.40319344,3.025,7,9,3.5,6,7,6,5.5
+285,25,female,No,2,670,The state of Florida underwater,0.67593646,2,2,1,1.666666667,76.02245538,2.9125,9,5,4,4,5,2,2.5
+286,25,female,No,2,671,Pictured cleaner than a new house,0.736711144,1,1,3,1.666666667,69.84546695,2.8625,4,6,1.5,6,5.5,6,5.5
+287,56,male,No,2,672,A Total Eclipse of the Heart,0.719058812,3,2,2,2.333333333,72.35716681,2.675,4,10,4.5,6,7,7,5
+288,47,male,No,2,673,It's uncomfortable inside this manatee,0.76776886,3,3,2,2.666666667,86.20420893,2.55,8,10,5,5,6,6,7
+289,65,female,No,2,674,"summer, vacation, water, sunshine, family",0.661856949,1,1,2,1.333333333,81.31283589,2.0375,6,12,6.5,7,6.5,6,5
+290,71,male,No,2,675,It's raining cats and dogs,0.668594956,1,2,3,2,75.679512,2.6875,3,9,3.5,6,6,6,6
+291,63,female,No,2,676,Large red eye in a dark sky cars on a road to nowhere,0.771859586,4,2,4,3.333333333,83.05680362,3.525,8,12,6,7,7,6.5,7
+292,60,female,No,2,677,a bridge made for night animals,0.738420904,2,1,4,2.333333333,78.89884877,2.9375,6,11,6,4,4.5,3.5,7
+293,25,female,No,2,678,robots on the beach in florida,0.707389474,4,3,2,3,74.98508596,2.5875,6,8,1,4,7,3.5,7
+294,39,female,Yes,2,679,A group of people running into a time machine,0.711236298,3,3,2,2.666666667,77.49923461,3.1375,6,10,1,6.5,6.5,1,6
+296,25,male,No,2,681,german shepard plays frisbee with rough collie,0.805816174,1,1,2,1.333333333,73.38071831,2.5125,6,8,3,3.5,2.5,3,3.5
+297,62,female,No,2,682,A clear blue lake by a waterfall,0.683199048,1,1,3,1.666666667,50.62136153,2.6375,8,10,4,6.5,7,7,6.5
+298,44,male,No,2,683,a sky below the sea,0.699812055,2,3,4,3,81.19595948,2.975,9,9,1,6.5,5,5,4.5
+299,42,female,No,2,684,an alien's view of the sunset,0.717763424,4,4,4,4,80.1822704,2.4375,5,4,1,6,3,2.5,4
+300,54,female,No,2,685,You are the apple of my eye.,0.706037223,2,1,2,1.666666667,75.07107219,3.0875,3,5,6,6,5.5,5,4
+301,42,male,No,2,686,Background should have very unique single color.,0.705159426,2,1,2,1.666666667,66.89714456,1.525,5,4,4,4,3,4,4
+302,25,male,No,2,687,my cat is the fluffiest in the world,0.776960433,2,2,1,1.666666667,75.43152372,2.025,7,9,2,4.5,6,4.5,4
+303,31,female,No,2,688,"Tall, clouds, leaves, bark, sky",0.685928404,2,1,2,1.666666667,76.66404336,2.725,6,8,4,3,4,2,6
+304,59,female,No,2,689,beach and sand sky,0.649023354,3,1,3,2.333333333,55.24745144,3.15,4,8,5.5,5.5,7,7,4
+305,53,female,No,2,690,person that is holding an opossum ,0.768082738,2,1,3,2,75.43495939,2.7,7,10,2.5,4,7,4,6
+306,40,male,No,2,691,Vibrant Urban Energetic Futuristic Dynamic Electrifying,0.691770852,2,2,3,2.333333333,72.30817124,3.5,4,4,4,7,7,7,7
+308,63,male,No,2,693,Dynamic Futuristic Energetic Urban Vibrant Electrifying,0.686182618,2,3,4,3,79.68371983,3.425,4,4,4,7,7,7,7
+309,50,female,No,2,694,A cowgirl in braids wearing a cowboy hat riding her horse through a pasture.,0.749860227,1,1,2,1.333333333,78.12536827,3.075,7,10,1.5,6,5.5,5.5,6
+310,51,male,No,2,695,"skyline , tall towers, flying cars, greenhouse, people, bicycles, small huts and gardens",0.762139261,3,4,3,3.333333333,67.75118772,2.5875,7,8,5,5.5,5.5,4,7
+311,67,female,No,2,696,Golden dreams through the night.,0.698330462,3,3,4,3.333333333,77.07337819,2.65,5,11,2.5,6.5,7,7,6
+312,54,female ,No,2,697,summer water beach warm sand ,0.622191548,1,1,3,1.666666667,65.56417147,2.4375,4,7,1.5,4.5,5.5,3,3.5
+313,23,male,No,2,698,"Amidst the bustling city, a nebula of city lights flickers in the night, casting a serene glow over the urban landscape, transforming chaos into a moment of calm and enchantment",0.776310563,2,2,3,2.333333333,82.64703902,3.725,7,6,2,4,6,6.5,4
+314,29,male,Yes,2,699,Planet made of multiple rounded cubes with a realistic tree,0.750492215,4,4,5,4.333333333,88.2789384,2.725,9,10,2,5.5,6,7,4.5
+315,29,female,Yes,2,700,sad vampire clown on a horse,0.726885438,5,3,2,3.333333333,81.38119447,3.0125,8,8,2.5,3.5,7,6,7
+316,53,female,No,2,701,heaven at war with itself,0.724983811,3,3,3,3,82.16684533,2.875,5,8,2.5,7,7,4,6
+317,22,female,Yes,2,702,all of the planets lined up with dogs sitting on top of each,0.765798509,3,3,2,2.666666667,74.98330041,2.875,8,7,5,7,7,6.5,7
+318,55,female,No,2,703,A goose swimming with a duck in a pond.,0.656816244,1,1,2,1.333333333,77.75462751,2.3625,5,9,2.5,7,6.5,4.5,4.5
+319,32,male,Yes,2,704,A person walking on air above a neighborhood.,0.744832635,4,2,3,3,70.39747643,2.475,8,10,4,5,6,4,6
+320,49,female,No,2,705,A dog with a cat face and claw hands,0.706324697,3,2,4,3,76.55135056,2.9125,7,8,1.5,6.5,6.5,2.5,6.5
+321,40,female,No,2,706,"A house made of sugar, spice and everything nice. ",0.727261424,2,2,2,2,81.04427006,2.675,7,11,1.5,5.5,4,4,6.5
+322,26,female,No,2,707,Vibrant Mystical Interconnected Luminous Transcendent Boundless,0.69874686,2,2,2,2,71.67653747,3.4625,6,9,5.5,4.5,4,5,6
+323,23,female,No,2,708,a jackolantern doing some christmas shopping,0.803169489,2,2,2,2,84.01870587,2.8,7,8,1,4,4.5,4,5.5
+324,50,female,Yes,2,709,Laundry hanging on a wire between two apple trees in the desert,0.7719751,3,2,3,2.666666667,84.34835825,2.6,7,7,5.5,6.5,5,3,6.5
+325,38,female,No,2,710,In the eye of the snow storm,0.708354652,3,2,5,3.333333333,72.09181935,2.275,4,5,2.5,7,4,5.5,7
+327,27,female,Yes,2,712,a modern day american real-world princess,0.720564544,1,1,2,1.333333333,80.90883229,3.1125,8,11,5.5,6,3,5,6.5
+328,64,female,No,2,713,"Many colors, soft pastel colors that delight.",0.697149813,2,2,2,2,54.04106293,2.1875,4,5,7,6,5.5,6,6.5
+330,26,male,No,2,715,Food that has the ability to eat itself,0.727716088,4,4,3,3.666666667,81.44602793,3.0375,6,10,5.5,7,7,7,7
+331,53,female,No,2,716,a bottle that contains the Eiffel Tower,0.781828761,3,2,2,2.333333333,87.29774283,3.125,8,11,1,7,6.5,4,5.5
+332,39,male,No,2,717,a sphere made of yellow poster board,0.716805398,1,1,1,1,85.59289133,3.225,9,11,1,4,7,3.5,5.5
+334,55,male,No,2,719,A city lit up like a Christmas tree.,0.729940772,1,2,2,1.666666667,63.68764483,2.7,7,9,1,6,6.5,6,5.5
+335,26,other,Yes,2,720,magic fantasy forest at nighttime,0.685824573,1,2,4,2.333333333,77.42900373,2.325,7,6,2.5,4.5,3.5,4,6
+336,59,female,No,2,721,Fall is a time for changing colors,0.715031385,1,1,4,2,74.88256136,2.475,7,10,4,7,7,6.5,6
+338,35,male,No,2,723,Dog running after a happy ball.,0.719453752,2,1,1,1.333333333,68.24411026,2.5875,10,5,6.5,4,6.5,7,4
+339,70,male,No,2,724, cowboy circling a galaxy,0.678422391,3,3,2,2.666666667,79.62563409,2.9125,8,10,1,5.5,6,6,4.5
+340,47,female,No,2,725,"planet, giant futuristc",0.750826001,3,3,3,3,76.64921724,2.5875,4,11,1,4,4,1,7
+342,58,female,Yes,2,727,an umbrella big enough to shelter San Francisco from a rainstorm,0.756128311,4,2,3,3,80.19125971,2.875,5,9,5,6.5,7,6,5.5
+343,43,female,No,2,728,A water bottle smaller than a mouse,0.726497889,2,1,2,1.666666667,76.80701706,2.6875,6,11,6,7,6.5,7,7
+344,33,male,Yes,2,729,a red sun rising over a blue landscape,0.664492369,2,1,3,2,83.15328441,3.05,7,8,2,7,7,4,7
+345,25,male,No,2,730,colors collide like fireworks on new years,0.76158452,3,2,3,2.666666667,82.51783777,2.8875,6,4,4,6.5,7,6.5,4.5
+346,45,female,Yes,2,731,A sailboat sailing under the water,0.717001259,3,3,4,3.333333333,70.79940339,2.9375,6,7,4,6,6,6,5.5
+347,33,female,No,2,732,life is beyond the horizen.,0.760861099,2,2,4,2.666666667,74.62602545,2.2625,6,6,5,4.5,3,6,5
+348,25,male,No,2,733,rainbow island in the sky,0.698409438,3,3,2,2.666666667,73.33665636,2.4375,6,9,4.5,6,6,4.5,6.5
+349,28,female,Yes,2,734,a farmhouse in the middle of a colorful jungle,0.713775456,1,1,3,1.666666667,83.62472103,2.775,8,8,4.5,5.5,5,4.5,5.5
+350,42,female,No,2,735,Flowers in a small garden,0.646080256,1,1,3,1.666666667,73.63796628,2.4875,4,6,1.5,6,6,4,4
+351,81,male,No,2,736,large city; street scene; tall buildings; taxi cabs; lots of people; store windows; happy faces; bright colors,0.777810693,1,1,1,1,76.29956922,2.95,7,7,2.5,7,5,6.5,4.5
+352,51,other,Yes,2,737,bespectacled mauve orangutan with apron,0.803361714,3,2,3,2.666666667,90.2950483,2.925,6,10,2,2.5,4,2,6
+354,35,male,No,2,739,A peaceful place like promise land.,0.711525977,1,1,3,1.666666667,80.3003824,1.3375,3,6,3.5,7,6.5,7,6.5
+355,35,male,No,2,740,A child dancing in a field of roses,0.666285813,2,1,4,2.333333333,77.98051625,2.8125,7,8,5.5,7,7,7,6.5
+356,58,female,No,2,741,an app pulling an apple,0.653194427,3,2,2,2.333333333,79.56458601,2.925,7,9,2.5,7,7,4.5,5
+357,48,female,No,2,742,Sky sunset purple orange blue ,0.504936516,1,1,2,1.333333333,71.91029599,2.4,7,6,5,6,5.5,7,6.5
+358,51,female,No,2,743,A hunter shoots down the Sun due to unbearable heat.,0.774307251,4,3,3,3.333333333,70.07453711,2.6625,6,10,3,6.5,7,3.5,6.5
+359,53,female,Yes,2,744,a baby dressed in white laying in snow with angels looking down on it,0.737227321,3,1,2,2,71.22126179,2.7125,6,7,6.5,6,6,5.5,4.5
+360,50,female,No,2,745,"lover of butterflies, crocheting and watching murder shows",0.785441041,2,1,2,1.666666667,65.10988722,2.775,7,10,2,4.5,6.5,3,3
+361,36,male,No,2,746,A globe in the sky reflecting the planets.,0.7002756,4,2,2,2.666666667,74.47093197,3.5,10,5,5.5,4,6.5,7,6.5
+362,65,female,No,2,747,The grand canyon on a spoon,0.74342829,5,3,5,4.333333333,81.37396798,2.475,4,8,1.5,6.5,3,1,7
+363,46,female,No,2,748,An image of a brain covered in images representing the 5 senses,0.751849294,5,5,2,4,79.98832454,3.3875,7,7,1.5,6,6.5,4,6
+364,50,female,No,2,749,"green, can, red, pop, letters",0.675765753,1,1,1,1,76.2557922,2.475,5,6,3.5,5,7,4.5,6
+365,69,female,No,2,750,a large colorful rainbow surrounding the entire earth,0.726747513,3,1,2,2,78.81809349,2.35,6,10,4,7,7,7,5.5
+366,29,male,No,2,751,Giant spider robots destroying the capital,0.733339667,2,2,3,2.333333333,79.28937109,3.175,5,7,1,6.5,6.5,5,6
+367,42,female,No,2,752,Crazy and off the wall lines.,0.755427718,3,2,3,2.666666667,78.35264005,2.9625,7,10,3.5,7,7,7,5
+368,37,male,No,2,753,rain drops as big as icebergs,0.75437057,3,2,4,3,88.87203916,2.675,9,7,4,6,5,3.5,7
+369,56,female,No,2,754,"empty, vacant , meaningless,useless, zero",0.679784596,1,1,2,1.333333333,76.16893759,2.1125,3,5,4,6,5,7,7
+370,30,male,No,2,755,Fishes swimming through a cloud-filled sky.,0.792181134,4,3,3,3.333333333,83.34643608,3.6375,6,11,5,6,4.5,5.5,5.5
+371,22,female,No,2,756,curious and strange,0.564309835,4,3,2,3,74.97146619,2.9875,6,4,4,6,5.5,6,6
+372,31,male,Yes,2,757,the link between the vast universe and the smallest atom,0.735239685,3,3,4,3.333333333,72.42330653,1.35,7,8,2,6.5,6,6,3.5
+373,46,female,No,2,758,a house in the middle of a forest,0.68986088,1,1,3,1.666666667,81.88925242,2.875,8,9,7,4,4,4,7
+374,27,female,Yes,2,759,bunny swimming in the lake,0.681269705,1,1,2,1.333333333,81.89756029,2.75,10,8,2,6,5.5,3,3
+375,66,female,No,2,760,"Harmony, Enchantment, Radiance, Elegance, Tranquility",0.746625543,2,2,2,2,79.0239652,1.55,5,12,4.5,6,4.5,5.5,3
+376,25,female,No,2,761,Stairs leading to meaning of life,0.702863276,3,2,3,2.666666667,73.97974889,2.75,9,7,4,6,7,7,6
+377,41,male,No,2,762,Aliens prohibiting their kind from following the ways of planet earth,0.75463295,4,3,2,3,75.25637948,2.4625,6,8,6,4.5,5,4,4.5
+378,49,female,No,2,763,A library quiet as a church mouse,0.717634022,2,1,2,1.666666667,72.68862164,2.775,6,9,7,6.5,4,4,6
+379,38,female,Yes,2,764,neon green ocean with stormy fluorescent heavy clouds and flying black tree leaves,0.750044107,2,2,3,2.333333333,83.28843978,2.2875,4,6,1.5,7,6.5,7,7
+380,50,female,No,2,765,A giant pizza in the Roman Colosseum,0.756391943,4,3,3,3.333333333,72.60447702,2.3625,7,6,5,6.5,5.5,6.5,6.5
+381,52,male,No,2,766,riding a stolen bike in the dutch countryside,0.724350393,2,1,1,1.333333333,89.65412732,2.375,7,9,7,7,7,7,7
+382,45,female,Yes,2,767,Disney chibi girl with long brown hair and freckles,0.757887959,1,1,3,1.666666667,80.27001421,2.6125,4,6,6,4.5,5.5,5.5,5.5
+383,36,male,No,2,768,A frog chef cooking pizza while smoking a cigarette. ,0.731366038,5,3,1,3,76.68279629,2.8,9,11,6,6,6.5,5.5,5.5
+1,24,other,No,3,771,love is always a beauty,0.655994475,2,2,3,2.333333333,75.43726315,2.7125,5,8,2,5,4.5,2.5,5.5
+2,54,female,Yes,3,772,boat as pointy as the stormy sea,0.758122683,2,1,2,1.666666667,88.42622133,3.375,7,11,3,7,6.5,7,6
+3,34,female,No,3,773,A vase full of flowers and leaves.,0.702910423,1,1,1,1,77.25468522,2.4625,6,9,2.5,5.5,5,3,4.5
+5,75,female,Yes,3,775,apple egret tiki volcano rose,0.783970892,3,2,2,2.333333333,84.10266646,3,5,12,2.5,5.5,4.5,4.5,4.5
+6,37,male,No,3,776,A dragonfly the size of a plane lands on Los Angeles ,0.776661336,3,1,4,2.666666667,90.43564138,2.8875,4,10,1,5,4,2,4
+7,62,male,Yes,3,777,generate sky monster from the deep,0.765846908,3,3,3,3,80.25003587,2.4625,4,7,5,5,5,5,5.5
+8,19,male,Yes,3,778,A private school on top of Mount Everest.,0.734907091,2,2,3,2.333333333,75.80482222,2.2,7,7,2.5,6.5,4,6.5,4.5
+9,40,male,No,3,779,A cascade of watercolor dreams.,0.695894003,3,2,4,3,79.36656738,3.625,4,7,4.5,6.5,6.5,3.5,7
+10,24,male,No,3,780,A library where books come to life as colorful butterflies,0.763055205,3,2,2,2.333333333,76.94475635,3.65,7,7,4,5,5.5,6,5.5
+13,37,female,No,3,783,Bright lights of the city that never sleeps,0.724882305,2,1,3,2,68.14423544,2.675,7,5,5,6,4,5,6
+14,71,female,Yes,3,784,mountains with snow at the base and fall leaves at top,0.739282608,2,1,2,1.666666667,80.12474217,2.9375,6,12,3.5,6,5.5,6.5,6
+15,49,female,No,3,785,a cat with basset hound ears,0.717935026,3,2,3,2.666666667,77.47487429,2.8,6,8,3.5,6,6.5,3.5,5.5
+16,26,female,No,3,786,Twins that live on the moon,0.752182007,3,3,3,3,66.05219727,1.925,9,9,1,4,5,3.5,6
+17,44,female,No,3,787,lamp book waterfall moon bright,0.687670529,2,1,2,1.666666667,76.78454167,2.8,4,8,5.5,6.5,6.5,7,5
+18,23,male,Yes,3,788,"Fruits talking and interacting in a gym, one fruit getting steroids",0.764055967,4,3,3,3.333333333,81.44003552,2.625,9,10,2.5,4.5,4,6.5,6.5
+19,29,female,No,3,789,snowy city streets of New York after New Years,0.737408578,1,1,4,2,85.22904162,2.7125,7,9,5.5,5.5,3.5,6,7
+20,36,female,No,3,790,A road longer than the grat wall,0.771924138,1,1,2,1.333333333,77.62608353,2.7375,8,7,3.5,5.5,5,4.5,4.5
+21,50,male,Yes,3,791,Hellraisers Pin Head reading 12 rules for life to cenobites,0.802309513,4,4,2,3.333333333,68.78228592,2.725,6,11,4,7,7,7,5.5
+22,55,female,No,3,792,umbrella on a windy day,0.661374331,3,2,2,2.333333333,76.81490396,2.6,7,12,2,4,6.5,3,4
+23,52,male,No,3,793,A lion jumping over a tall building,0.708214462,3,2,2,2.333333333,70.88300423,3.2375,5,11,1.5,6.5,7,3.5,4.5
+24,28,male,No,3,794,"rust, olive, terracotta, mustard, sage",0.702669859,3,2,3,2.666666667,81.40750034,2.0125,4,9,2,5,6,7,6
+25,29,male,No,3,795,a cup of coffee larger than the sky,0.763455987,2,2,3,2.333333333,72.42624926,2.775,6,6,1,5,7,3,6.5
+26,37,male,No,3,796," Bold, dynamic, energetic, striking, powerful, expressive, fierce, unconventional, rhythmic",0.558587193,3,3,3,3,74.52767945,1.5875,4,10,2,5,6,7,6
+27,32,male,No,3,797,lively carnival under the stars,0.733941078,3,2,2,2.333333333,76.81438824,3.4,8,7,3.5,6.5,5,6,3.5
+28,33,male,Yes,3,798,A pink woman zombie larger than a bus,0.738524556,3,2,3,2.666666667,66.77522021,2.975,7,8,2,5,2.5,4,6.5
+30,28,male,No,3,800,A tree smaller than an ant.,0.698892057,2,2,2,2,77.41111384,2.5375,6,5,6.5,1.5,6.5,6.5,6.5
+31,48,female,Yes,3,801,Giant mermaids attacking a major city in the desert,0.737614751,3,3,2,2.666666667,78.98380866,2.775,7,10,1,6,4,4.5,6
+32,50,male,No,3,802,the sun and the moon arguing about the rainy weather,0.740642369,2,2,3,2.333333333,85.11357293,3.2625,7,10,3,4.5,6,4.5,3.5
+33,31,female,No,3,803,restaurant overlooking the beach sunset ,0.676078677,1,1,3,1.666666667,74.31994414,2.8,6,7,1.5,6.5,6.5,6.5,6.5
+34,48,female,No,3,804,robots getting married by elvis,0.743421912,5,3,3,3.666666667,82.24049571,3.05,7,11,1.5,6.5,7,7,4
+36,80,male,Yes,3,806,raccoon eating an apple,0.746629357,2,1,3,2,73.82799075,2.8625,6,11,1.5,6.5,7,7,6
+37,39,male,No,3,807,Billionaires flee burning Earth on penis rockets,0.746868134,3,2,2,2.333333333,68.87216533,2.7125,9,10,3,4,3.5,4.5,5
+38,36,male,No,3,808,A sailor dancing to rap music,0.708480179,3,1,2,2,88.69881129,2.65,6,11,1.5,4.5,6,5.5,2
+39,35,female,No,3,809,A morning beverage against the sunrise.,0.743176281,1,1,2,1.333333333,71.29945748,2.575,7,6,4,5,6.5,5.5,4.5
+40,44,female,No,3,810,A cat and dog being friends,0.692992389,1,1,2,1.333333333,73.02826955,2.65,7,9,1.5,7,6.5,4.5,4.5
+41,53,male,Yes,3,811,Casper the friendly ghost playing video games,0.761936724,3,2,2,2.333333333,81.77155689,3.1125,7,10,6,6,5.5,6,6
+42,61,female,No,3,812,funny backpack carrying tiny chihuahua,0.735104978,2,1,1,1.333333333,74.59465833,1.7,7,8,4,6.5,6.5,6.5,6
+43,41,male,No,3,813,A big moment at the end of a baseball game,0.731988132,3,1,3,2.333333333,75.43715359,2.725,6,9,1.5,4.5,3,1,3
+45,62,female,No,3,815,crane river standing fish dead speared beak,0.753770649,3,1,3,2.333333333,59.43323608,3.0875,6,9,7,6.5,7,7,6.5
+46,21,male,Yes,3,816,A mushroom with a autumn evening backdrop.,0.669087529,2,1,3,2,78.95849982,2.85,7,8,2,4,5,3.5,4
+47,27,male,No,3,817,sugar crystal smashed with hammer,0.703373432,4,1,3,2.666666667,88.67920414,2.975,9,11,4,5.5,4.5,2.5,4.5
+48,39,male,No,3,818,A little boy dreaming of candy and christmas,0.737492681,2,2,3,2.333333333,77.14913953,2.9,5,6,4.5,6,6,4,5
+49,45,male,Yes,3,819,a house atop a pillar of rock rising out of the sea,0.731911838,2,2,4,2.666666667,87.61066872,2.925,7,11,2,4,5,6,6
+50,44,male,No,3,820,The experience of existential pain,0.715439081,2,2,4,2.666666667,83.8342746,2.875,7,12,1.5,2.5,5,6,6
+51,42,female,No,3,821,A big heart full of lovers,0.705094755,2,3,2,2.333333333,70.64618401,2.8375,6,6,3.5,4,6.5,3.5,5
+52,48,male,No,3,822,An arsoned planetarium at sunset,0.751745343,2,2,2,2,82.14894004,2.725,7,10,2,4,4.5,2.5,6
+53,34,male,Yes,3,823,an exciting city sidewalk bustling,0.674635887,1,1,2,1.333333333,78.73360682,3.45,3,0,4.5,3,6,2.5,5
+54,21,female,No,3,824,ocean in a cup of coffee,0.682530284,4,3,4,3.666666667,72.28748273,2.6,8,6,4.5,5.5,4.5,6,7
+55,32,male,Yes,3,825,Man with cat in a plane flying through a nebula,0.732040644,3,3,2,2.666666667,88.57830552,3,10,9,6,4.5,2,2,4
+56,47,male,No,3,826,DIRTIER THAN A PIG IN MUD.,0.7299698,2,2,1,1.666666667,75.96820295,3.3,9,10,1,5,6,6,1
+57,34,female,No,3,827,A ghost flying on a broom,0.69247371,2,1,2,1.666666667,78.64341729,3.2,7,7,1,2.5,4,2.5,3
+58,28,female,No,3,828,The city of Geneva is a peace sign with the finger peace sign next to it,0.757045686,3,4,3,3.333333333,77.98802044,2.2875,5,11,3.5,7,6,6.5,5
+59,30,other,No,3,829,Vacant empty white blank snow,0.613193333,1,1,3,1.666666667,77.8497786,3.475,11,12,4,5.5,3,3.5,6
+60,57,male,No,3,830,lonely street at night reflecting people who are not there,0.741173327,1,1,4,2,88.23724792,2.475,8,12,3.5,6.5,4.5,7,7
+61,59,female,No,3,831,stop yield sign traffic smog congestion,0.753172159,1,1,3,1.666666667,78.61047018,3.1125,6,10,1,6,5,6,2
+62,35,male,No,3,832,puppies playing with a red ball,0.729803324,1,1,2,1.333333333,74.82222113,2.7875,5,6,2.5,6,6.5,5.5,5
+63,77,female,No,3,833,A baby crying in a tub,0.674426556,2,1,2,1.666666667,68.64912801,2.5875,3,6,2,6,5.5,4.5,6.5
+64,58,male,Yes,3,834,A commercial airliner that is four stories high.,0.744828522,3,3,2,2.666666667,93.29081745,2.5,7,11,5.5,7,7,6.5,6.5
+65,33,female,No,3,835,human monster with cute baby,0.676021755,3,2,4,3,77.05119178,2.75,8,10,5,5.5,6,4.5,5
+66,30,male,No,3,836,A plate of Georgia cookies ,0.658443809,1,1,2,1.333333333,77.12447029,2.8875,9,8,5.5,6,5.5,4.5,7
+67,60,female,No,3,837,wild animals working hard at the office,0.747726679,4,3,3,3.333333333,78.39734416,2.975,7,9,1.5,6.5,7,7,6
+69,32,female,No,3,839,The pyramids of Egypt relocated to the middle of London,0.739169836,2,2,3,2.333333333,85.06744763,2.7125,7,10,1.5,6.5,5,4.5,6
+70,22,female,No,3,840,dog chasing cat,0.580339015,2,1,1,1.333333333,68.18705648,2.7375,9,6,3.5,5.5,5.5,6,5.5
+71,41,male,Yes,3,841,skiing on sand mountains in the middle east,0.743645549,5,1,4,3.333333333,76.77323685,3,7,11,6.5,6,7,6.5,6
+72,24,male,No,3,842," Rainforest, Canopy, Wildlife, Lush, Adventure",0.608445108,1,1,4,2,72.97338091,2.525,4,4,3.5,3.5,3.5,3.5,5.5
+73,36,female,No,3,843,A kid that has all of the Halloween candy.,0.754213214,1,1,3,1.666666667,71.4370404,2.7125,8,8,2,5.5,4,3.5,4.5
+74,36,male,Yes,3,844,The pitiful end to humanity and creativity,0.739070773,4,3,4,3.666666667,70.70052134,2.5125,8,10,1,4.5,5,3.5,6
+75,30,female,No,3,845,bodies with animal heads on farm old style,0.741530836,4,3,5,4,75.58694847,2.6375,5,9,3.5,3.5,5.5,4,5
+76,27,male,No,3,846,Seattle but inside a snow globe,0.741961122,2,1,3,2,73.32540091,2.5375,5,5,4,4,4,5,3
+77,70,female,No,3,847,A giant rabbit terrorizes Manhattan.,0.705107868,2,2,2,2,90.82922815,2.775,7,11,3,6.5,5.5,5,6
+78,54,female,No,3,848,person climbing a tree that is big as a mountain,0.716907561,2,1,3,2,80.46955421,3.1375,8,12,1,6.5,6,3.5,6.5
+79,64,female,No,3,849,Music that plays in many colors,0.709571838,3,3,3,3,70.81182124,2.6625,7,11,7,7,7,7,7
+80,39,male,No,3,850,Race car flame thower blue,0.7724424,3,1,2,2,80.02514967,2.125,8,4,3,6,5.5,4,3
+81,43,male,Yes,3,851,A computer that has ears,0.701927722,4,2,3,3,72.57019849,2.6375,4,10,6.5,7,7,7,7
+82,27,male,Yes,3,852,A tractor if it was gay,0.732600033,3,2,2,2.333333333,80.91582657,2.925,7,10,2,3.5,6,1.5,4.5
+83,35,male,No,3,853,A cascade of colorful umbrellas suspended in mid-air.,0.731065512,3,3,4,3.333333333,76.31342145,3.5875,7,6,3.5,7,6.5,6.5,6
+84,36,female ,Yes,3,854,A giant fiery rocket exploding across the sea,0.70819509,2,2,2,2,80.61795557,2.6875,3,6,4,6.5,6.5,6.5,6
+85,32,male,No,3,855,A warrior in a garden,0.624254286,2,2,3,2.333333333,70.70533378,2.75,2,11,3.5,3.5,4,3,3.5
+86,30,female,No,3,856,A chair made for ants,0.722435534,3,2,2,2.333333333,81.67065904,3.0375,4,4,2,6,6.5,6.5,4.5
+88,52,male,No,3,858,"Intense and eager enjoyment, interest, or approval for something.",0.731731236,1,1,2,1.333333333,81.88825541,3.225,0,6,4,4,4,4,4
+89,50,male,Yes,3,859,Butter melting on top of ice,0.667577028,3,2,2,2.333333333,82.39404922,2.65,4,9,2,2,5,1.5,6
+90,28,female,No,3,860,colorful outside farm animals living off of land,0.756278574,2,4,2,2.666666667,75.96816965,1.9625,6,4,4,4,4,4,4
+91,57,male,No,3,861,Scientists in drag playing football on another planet,0.756666303,5,5,2,4,79.60375065,2.8375,8,10,4,4.5,6.5,7,5
+93,58,male,No,3,863,A house smaller than a playing card,0.711737812,3,2,3,2.666666667,72.95827866,2.875,6,10,6,7,7,7,7
+94,61,male,No,3,864,A huge monolith on top of a mountain,0.73755604,2,1,2,1.666666667,80.89086005,2.7375,6,8,3,4.5,3.5,3.5,6
+95,27,male,No,3,865,Snowy mountains,0.483493239,1,1,2,1.333333333,74.7514636,2.5375,5,8,6,4,4.5,6,4
+96,51,male,Yes,3,866,A brown bear shaking hands with a marmoset ,0.783714294,3,2,3,2.666666667,75.07979678,3.3125,9,11,7,5,7,7,7
+98,29,female,No,3,868,a stroll down rainbow lane,0.729269564,2,2,3,2.333333333,83.14403125,3,7,7,4.5,5,5,4.5,4
+99,42,male,No,3,869,A red bird flying high above the city ,0.734415591,2,1,2,1.666666667,84.3940922,3.2875,7,9,3,3.5,7,5.5,6.5
+100,36,male,No,3,870,giant ant steeping on a tiny human,0.752244234,2,2,3,2.333333333,68.92921101,2.45,7,7,3.5,5,3.5,3.5,4.5
+101,20,male,No,3,871,abstract in a gross way,0.710554838,5,4,3,4,85.2793547,2.4125,4,4,4,6,6,6,6
+102,66,female,No,3,872,mountain extreme earth heaven angels,0.626682222,2,2,3,2.333333333,52.37244978,2.725,7,10,4,6,7,7,5.5
+103,55,female,No,3,873,"death, smile, phone, excite, bathroom, honor",0.786705434,4,3,2,3,77.70444825,2.55,8,6,4,4.5,6,3.5,5
+104,46,male,No,3,874,a battle between heaven and hell,0.715153456,3,2,2,2.333333333,80.22840534,2.9375,8,11,1.5,6.5,6,3.5,2.5
+105,50,male,Yes,3,875,A starving person sitting outside of a buffet restaurant,0.722986042,4,1,3,2.666666667,71.71553451,2.1125,6,8,2,7,3.5,3,4
+106,65,female,No,3,876,A cat batting suns and planets around like a ball.,0.747111499,3,3,3,3,78.62194904,2.8375,7,12,2.5,4,4.5,1,6
+107,46,male,No,3,877,An orchestra of birds playing instruments in a rainbow sky.,0.733930707,3,3,2,2.666666667,76.12778867,3.6625,4,8,2,4.5,5,7,4
+108,23,male,Yes,3,878,green spider in the sky,0.724505961,2,2,2,2,82.96824766,3.0375,7,6,5.5,4,5,4,5.5
+109,40,male,No,3,879,growth represented in plants,0.66656673,1,2,2,1.666666667,79.167058,3.05,8,6,4,2,5.5,2,3.5
+110,54,male,No,3,880,Colorful parallelogram bullying black-and-white trapezoid,0.801774263,2,2,3,2.333333333,88.33483584,2.8625,11,11,1,3.5,4.5,3.5,2.5
+111,34,female,No,3,881,What the oceanfloor sees when looking above,0.778078794,2,1,3,2,81.9694505,2.375,8,7,6,6.5,3.5,4.5,6.5
+112,67,male,No,3,882,audience at a theater performance that has gone terribly awry,0.777546406,3,2,3,2.666666667,60.38428914,2.9625,9,10,1.5,5,7,6,5
+113,39,male,Yes,3,883,A flying car moving through thick fog,0.747639656,2,2,3,2.333333333,76.68823948,2.475,7,10,2,5,5,2.5,3
+114,42,male,No,3,884,Mysterious moonlit enchanted jungle with bioluminescent creatures.,0.781752884,1,1,4,2,76.59245023,2.8,5,1,3,5.5,6.5,4.5,5.5
+115,57,female,Yes,3,885,Playing a baseball game with a football.,0.638760805,2,2,2,2,77.33390681,2.95,9,12,6,6.5,5,5.5,6.5
+116,57,female,No,3,886,a building big enough for king kong,0.723696887,2,2,2,2,74.95531963,3.2125,6,9,3.5,4,6.5,7,6.5
+117,45,male,Yes,3,887,a 100 course meal on a giant table,0.733990669,3,2,2,2.333333333,69.75836725,2.7625,9,7,4,4,5.5,5.5,5
+118,41,male,No,3,888,A chain is can be placed in the center of a cake.,0.702477992,5,2,3,3.333333333,74.73304538,2.55,3,8,3.5,6.5,5,5,5.5
+119,50,male,No,3,889,The earth dressed like a boxer to fight diseases,0.774404705,3,4,2,3,77.35921542,2.9875,5,10,4.5,4.5,7,5,6.5
+121,40,female,No,3,891,stars inside of a Earth and moon,0.708924115,3,2,4,3,73.63088876,2.3125,6,8,2.5,4.5,6,4.5,4
+122,35,female ,No,3,892,The long wedding gown train waves like an ocean,0.767587423,2,1,3,2,71.90671627,2.3625,7,6,2,5.5,6,5,5.5
+123,60,male,Yes,3,893,Manking is free to do whatever they want,0.786877275,4,4,3,3.666666667,62.4904485,2.65,7,9,3,6,4,4,5
+124,61,female,No,3,894,bouncing dog ball sunny weather,0.723779738,1,2,2,1.666666667,81.68974272,3.0375,8,10,6,6.5,6.5,6,4.5
+125,23,female,No,3,895,donut bigger than cop car,0.768573701,3,2,2,2.333333333,77.23422568,2.6375,8,5,6,4.5,4,4.5,6
+126,61,female,No,3,896,Oversized garbage trucks picking up trash throughout the cities on autopilot and no humans.,0.801209331,2,2,2,2,82.17617625,1.775,3,7,4,7,7,7,7
+127,34,female,Yes,3,897,"psychedelic, woman, renaissance, pretty, hair ",0.708323896,2,2,3,2.333333333,82.01428768,2.275,6,4,4,6,6,5,6.5
+128,32,female,No,3,898,A brain consumed with technology,0.6954844,3,2,3,2.666666667,66.38484101,2.9,6,6,1.5,7,7,4.5,7
+129,43,female,Yes,3,899,underwater view of tide pools and sea life,0.750860155,1,1,3,1.666666667,76.21452578,2.5375,5,12,2,6,4,1.5,4
+130,44,female,No,3,900,statue of woman underwater,0.646160901,3,2,2,2.333333333,77.44706294,3.0875,5,10,3,6,7,6.5,7
+131,37,female,No,3,901,A shoeless woman living in a boot,0.732969403,4,3,3,3.333333333,73.97611904,2.7,6,8,3.5,7,6.5,5.5,5.5
+132,77,male,No,3,902,mountain ice clouds snowing lightning,0.660218298,2,1,3,2,75.6046618,2.7625,6,11,3.5,6,4,6.5,4.5
+134,21,female,No,3,904,Restaurant that serves halloween creatures,0.755002737,2,2,2,2,83.22137818,2.5875,10,9,2.5,4,5,1.5,3
+135,76,female,No,3,905,carpenters and ladders dance at night,0.709855378,4,4,2,3.333333333,82.45867656,2.55,5,12,4.5,6.5,7,7,6.5
+136,67,female,No,3,906,winter woodland scene that is spiritual,0.731851339,1,1,3,1.666666667,86.21631673,2.775,7,12,1.5,5,5,3,2
+137,77,male,No,3,907,A light show from drones of different colors,0.735638976,3,2,3,2.666666667,49.13207889,2.375,6,11,3,5,5,7,5
+139,25,female,No,3,909,a blanket made of worms ,0.701312065,3,3,2,2.666666667,89.04304718,3.1,7,10,2,6.5,6,5,4
+140,48,male,Yes,3,910,Giant angry bee attacking pesticide plant ,0.707091808,2,2,2,2,81.40527787,2.75,5,9,5.5,6,3.5,3,5
+141,63,male,Yes,3,911,"A kitten sleeping with a puppy,",0.657176733,1,1,2,1.333333333,78.71643049,3.0375,5,8,4,2.5,4,3.5,4
+142,41,male,Yes,3,912,a man without a face,0.65497613,4,2,3,3,78.49548073,2.5125,6,8,6,6,6,6.5,7
+143,30,female,No,3,913,ocean getaway with tropical trees and birds,0.747296989,1,1,3,1.666666667,80.50623423,2.7875,9,7,2.5,6,7,4.5,6
+144,50,female,Yes,3,914,creepy theatre set with dark furniture ,0.730087042,2,1,3,2,77.17635759,3,6,12,4,5.5,5.5,6,7
+145,36,female,No,3,915,A summer BBQ by the lake,0.719495833,1,1,2,1.333333333,76.39601837,1.8875,7,5,2,3.5,4,1,4
+146,58,female,No,3,916,Fall Foliage from the highest mountain top,0.726312757,1,1,4,2,54.181606,2.5625,7,7,5.5,5.5,5.5,5,6
+148,56,male,No,3,918,a maelstrom turning into a mirror,0.764823377,3,4,4,3.666666667,75.98650333,2.9125,8,11,2,5,5.5,4,5.5
+149,50,female,No,3,919,a domestic cat that is larger than an elephant,0.733373225,2,2,2,2,71.95156458,3.0375,5,6,6.5,6.5,7,7,6
+150,45,female,No,3,920,snowcapped mountain with trees and lake ,0.716440916,1,1,2,1.333333333,74.65853322,3.0375,7,9,1,7,7,6.5,6
+151,28,female,No,3,921,a bowl larger than a bowler hat,0.700310826,3,1,2,2,86.5360859,2.9375,2,9,1,2,3,4,5
+152,42,male,Yes,3,922,Alpine Snow-Covered Bliss,0.753825963,1,1,2,1.333333333,73.82376481,2.2125,6,10,3,6.5,7,5.5,6
+153,43,male,Yes,3,923,two lovers in a field being watched by a mountain goat,0.742118597,2,1,2,1.666666667,90.05297657,2.825,9,10,4,6,5.5,4,6
+154,46,female,Yes,3,924,woman wearing a kimono holding a cup of tea,0.755485535,2,1,3,2,78.86845987,3.175,6,11,3.5,5.5,5,6.5,6.5
+155,63,male,No,3,925,blanket covers a large building,0.701059997,3,3,3,3,77.88708909,3.1125,6,9,1,7,5,7,7
+156,68,female,No,3,926,Twin Siamese cats chasing after the bright red fox,0.769781232,1,1,2,1.333333333,72.19786115,2.7375,7,8,4,4.5,6,5,6
+158,35,male,No,3,928,A giant lazer made out of cheese shooting the moon,0.806285203,4,3,3,3.333333333,76.34288935,2.8,6,10,6,6,4,6,6
+160,38,female,No,3,930,twitch streamer getting roasted over a fire,0.787445068,2,1,2,1.666666667,74.08118606,2.8,7,9,3.5,3.5,5.5,4,5.5
+161,30,male,No,3,931,a table set with foods from an alien world,0.733173072,3,2,3,2.666666667,76.21011276,3.375,8,10,1,6.5,6.5,6.5,5
+162,45,female,No,3,932,A dog watching the sun set by the beach,0.723600507,1,1,2,1.333333333,69.59451586,2.6,7,10,1.5,6.5,6,6.5,4.5
+164,39,male,Yes,3,934,a volcano erupting confetti ,0.752174258,3,2,3,2.666666667,81.63704151,3.475,6,8,4,7,6.5,4.5,7
+165,25,male,No,3,935,a phone that is made of rock,0.7227422,5,2,4,3.666666667,81.35063097,2.3,8,8,5.5,6.5,6,6.5,6.5
+166,35,male,No,3,936,A giant volcano on the moon,0.708443582,2,1,2,1.666666667,77.67117109,2.675,9,9,1.5,6.5,7,7,6.5
+167,25,male,No,3,937,Cars racing on the track,0.689252913,1,1,2,1.333333333,86.60097537,2.3,11,8,3.5,4,4.5,4.5,5.5
+168,40,male,No,3,938,Arts within art,0.600021362,4,5,4,4.333333333,72.02795928,3.1625,13,12,4,5,7,7,5
+169,37,male,No,3,939,a child playing on a playground,0.625809669,1,1,2,1.333333333,80.81683402,3.25,4,5,3,4.5,4.5,4.5,5
+170,39,male,No,3,940,A couple of minutes before the big bang.,0.743207514,2,1,3,2,79.22307294,2.8625,6,10,2.5,4,6,5,5
+171,60,female,No,3,941,dog cats desk computer eyeglasses,0.744386971,1,1,2,1.333333333,79.9038528,2.8375,6,8,2,6.5,6,6,5.5
+172,57,male,No,3,942,An avalanche collapsing on the mountain side,0.694607437,1,1,3,1.666666667,NA,2.7375,4,8,3,6,5.5,7,6
+174,50,female,Yes,3,944,candles made from air,0.692812741,4,3,3,3.333333333,78.97099526,2.8,9,11,4,5,4,3,6
+175,28,male,No,3,945,a dog smaller than a mouse,0.6753335,1,1,2,1.333333333,76.30207627,2.7125,6,7,1.5,4,2.5,2,1.5
+176,44,male,No,3,946,ancient romans at a rave,0.712678194,2,2,2,2,78.38153041,2.3625,9,8,5.5,6,6,6.5,5
+177,34,female,No,3,947,A fairie circle inside of a forest.,0.749945462,1,2,4,2.333333333,72.86331341,2.7875,5,7,4,4.5,5.5,5,4
+178,49,female,Yes,3,948,Fields of bright red poppies and lavender growing together,0.722048461,1,1,4,2,77.1906568,2.35,4,10,3.5,7,6.5,7,7
+179,39,female,No,3,949,an out of this world viewpoint ,0.730080843,2,2,5,3,80.86224734,2.7125,7,7,4.5,6,5.5,6,4.5
+180,42,male,No,3,950,the duality of forced consciousness,0.696292877,5,5,4,4.666666667,88.2494412,3.1625,7,9,5.5,4,4,3.5,6
+182,40,female,No,3,952,Abandonment Resilience Transformation Decay Growth,0.682843149,4,3,5,4,79.67305573,2.85,5,6,1,6.5,5,5.5,3.5
+183,34,female,No,3,953,a forest made out of metal,0.688950539,3,4,5,4,76.67126656,3.425,4,11,4,5.5,2.5,4,6.5
+184,39,male,Yes,3,954,A step going backwards,0.681687951,3,2,3,2.666666667,62.65893146,2.05,7,9,5.5,4,5,3.5,5
+185,33,male,Yes,3,955,a frog on a bench,0.642386496,2,1,2,1.666666667,79.85259766,2.975,6,7,2.5,5,6.5,4,6
+186,35,male,No,3,956,feeling funky on a bright afternoon,0.727910697,3,2,4,3,79.74964737,3.175,5,7,4,6,6,6.5,5.5
+187,22,male,No,3,957,Girl that is falling from the sky.,0.741659641,4,2,4,3.333333333,60.66679082,2.5875,3,6,3.5,3,4.5,5,3.5
+188,29,male,No,3,958,Jackie Robinson sliding into home plate,0.707321584,2,1,2,1.666666667,80.25741744,3.1125,7,10,1,7,7,4.5,7
+190,21,female,Yes,3,960,A field of bison where each bison is its own forest,0.749095857,3,4,3,3.333333333,83.32096557,3.4375,10,7,6,6.5,5.5,4,7
+192,32,male,No,3,962,flamingos running in the wind,0.762594402,3,2,2,2.333333333,77.92192721,2.7875,7,10,7,3.5,7,7,6
+193,40,male,No,3,963,"Valley, Old houses, Gravel road, Mailbox, dog",0.756025493,1,1,3,1.666666667,63.96770768,2.5125,8,10,1,6,5.5,3.5,4
+195,58,female,No,3,965,bicycle with a huge rider,0.651097298,3,3,1,2.333333333,74.39626136,3.2625,6,7,6.5,7,7,6.5,4
+196,46,male,No,3,966,Car with over one thousand horsepower,0.723774791,1,1,2,1.333333333,56.58742991,2.875,4,7,7,2.5,7,6.5,6.5
+197,30,male,No,3,967,Giant red dog teaching a young girl,0.718973517,2,1,3,2,73.56472775,3.0375,9,10,3,5,7,5,3
+198,43,male,Yes,3,968,"ghost, jockstrap, violin, hockey, dodecahedron",0.793664396,4,5,2,3.666666667,82.73319241,3.1,3,10,1,5,7,4.5,7
+199,40,female,No,3,969,Tupac Shakur as a Sesame Street Character,0.761190712,2,2,3,2.333333333,80.25312965,2.9625,7,9,5,3,6.5,4,6.5
+200,31,male,No,3,970,Sharks swimming but with jetpacks launching them in the air.,0.750300527,4,3,2,3,82.8017021,2.4875,6,7,1,5.5,5.5,6.5,1
+201,46,male,No,3,971,The Beatles fly with Lucy in the sky with diamonds,0.740707219,3,3,3,3,82.23655529,2.7125,8,7,4,4.5,4.5,4.5,5.5
+203,39,female,No,3,973,cars in a parking lot of a school,0.697095335,1,1,2,1.333333333,76.14057142,3.0375,8,8,6.5,5,5.5,7,6.5
+204,61,male,No,3,974,a dog who likes to fly in the air,0.745251358,2,2,2,2,82.11053395,3.125,5,11,3,4,6,5,5
+205,28,male,Yes,3,975,A floating rug in baltimore surronded by aliens,0.812590897,4,4,2,3.333333333,75.85072812,2.325,7,7,3.5,7,5,5.5,4
+206,43,male,Yes,3,976,Santa looking at a magazine in his workshop by a window,0.746546745,1,1,2,1.333333333,80.92028935,2.9,8,9,2,6,6.5,6.5,5
+207,34,female,No,3,977,A chicken bigger than a chocolate chip,0.717270255,2,1,1,1.333333333,74.8089653,1.9875,6,5,3,4.5,4.5,2.5,2.5
+208,31,male,No,3,978,dogs wearing baseball uniforms,0.651636958,2,1,2,1.666666667,78.82510342,3.275,8,10,4.5,4,5,3.5,5
+209,47,male,No,3,979,the food of the gods made on a campstove,0.768240809,3,2,3,2.666666667,81.018812,3.2375,8,11,3.5,4,6,6.5,4.5
+210,61,female,No,3,980,a cat with a beak and wearing hot pink boots,0.720298767,4,3,2,3,80.61197943,3,5,11,4,7,7,6.5,7
+211,58,male,No,3,981,car being driven facing the wrong way,0.749897659,1,2,2,1.666666667,78.49445107,2.4875,7,9,3,5.5,5.5,5.5,5
+213,70,male,Yes,3,983,a nighttime skyscraper reflected in a sidewalk puddle,0.71109128,1,1,3,1.666666667,85.95698031,3.2375,9,12,3,4.5,3,5,4.5
+215,33,other,Yes,3,985,Donald Trump and Joe Biden playing Fortnite,0.78758055,2,1,3,2,80.19291466,2.65,5,8,1,2.5,3,2,7
+217,30,male,No,3,987,A cat sleeping on a big leaf.,0.719072282,3,2,3,2.666666667,69.36975611,2.4125,8,7,1,7,5.5,2,3
+218,23,female,No,3,988,Rats swinging on a swingset on the beach,0.729280531,3,3,3,3,71.24403123,2.1125,6,6,2,4.5,4,3,3.5
+219,40,male,No,3,989,Family barbecue with the neighborhood,0.673579335,1,1,2,1.333333333,76.16450049,2.8375,8,9,6.5,5,7,7,7
+220,33,male,No,3,990,Egyptian humanoid birds on the moon contacting Earth.,0.763714254,4,4,2,3.333333333,80.01294828,3.1625,9,11,1,4.5,5.5,5.5,3.5
+221,64,female,No,3,991,"disabled , vehicle, car, parts , tools.",0.676231146,3,1,3,2.333333333,68.67053544,2.1125,5,9,6,6,6,6.5,6.5
+222,32,male,No,3,992,car driving on an upside down road,0.710308313,3,3,4,3.333333333,80.54484036,2.025,8,8,4.5,4.5,5,6.5,4.5
+223,42,female,No,3,993,A man wearing a pumpkin on his head.,0.719563484,2,2,2,2,74.1618833,2.7125,4,9,3,4.5,3,2,5
+224,54,male,No,3,994,looking around while laying down in a two dimensional world,0.771692693,4,5,2,3.666666667,81.23255691,2.8375,7,11,2,6,5.5,5,3.5
+225,49,female,Yes,3,995,Cat outside on firetable looking inside.,0.764395893,1,1,3,1.666666667,69.78668762,2.875,8,9,2,4,6,2,2.5
+226,77,male,No,3,996,money magnet,0.574763477,3,2,3,2.666666667,81.6696869,1.95,6,6,5,6,6.5,5.5,4.5
+227,35,male,No,3,997,Rugged Untouched Vast Serene Awe-inspiring,0.720837891,1,2,1,1.333333333,74.46842375,2.9375,3,4,4,7,7,7,7
+228,29,male,No,3,998,Dogs at high altitudes swallowing greenhouse gases,0.723381639,4,3,2,3,87.68519152,2.8625,9,11,3,4,4,3.5,4
+229,45,male,No,3,999,Fish team up to attack and fight off a shark,0.738443971,2,1,3,2,75.94414789,2.875,5,9,4,4,6,3.5,1.5
+230,64,male,Yes,3,1000,whirling dandelion seeds spiral around a luminous cosmic lagoon.,0.791791797,3,3,4,3.333333333,82.60250975,3.7875,6,6,3.5,6.5,5,6.5,6
+231,39,female,No,3,1001,bold knight defending a wounded dragon from another knight,0.70935452,4,2,4,3.333333333,83.30349694,3.35,8,12,1.5,6,4,5,4.5
+232,36,female,No,3,1002,serene underwater library with books made of coral,0.770891309,3,3,5,3.666666667,74.00100334,2.5875,8,12,6,6.5,6,6,5
+233,41,female,Yes,3,1003,An owl on the moon,0.687177658,3,2,3,2.666666667,75.48921034,2.1875,4,7,1,5,6,4.5,6.5
+234,47,female,No,3,1004,An alien ship flies over towers in Chicago,0.741249323,2,2,3,2.333333333,66.38836626,3.1625,3,11,5.5,6,7,7,7
+235,69,female,Yes,3,1005,drag racing car revving at start line with smoking tires before actually taking off,0.799595296,1,2,2,1.666666667,75.56258163,2.1625,4,9,2.5,6,5,5.5,3.5
+236,64,female,No,3,1006,bowl of fruit on a table,0.692448914,1,1,2,1.333333333,73.2047418,2.325,5,8,1.5,4,6.5,4.5,1
+237,55,female,Yes,3,1007,A Greek goddess fishing for lobster in Maine,0.742835104,4,3,2,3,84.7067337,3.2,5,10,1.5,7,6.5,5.5,5.5
+238,24,female,No,3,1008,a hungry couch eating its own pillows,0.755436838,3,2,3,2.666666667,78.41725163,3.2875,11,10,2,7,4.5,2.5,5
+240,42,female,No,3,1010,trees that have animals as leaves,0.719313025,2,4,3,3,85.30516773,2.8375,9,11,7,6.5,7,6,5
+241,34,male,Yes,3,1011,a vanilla ice cream cone screaming,0.704907358,3,2,3,2.666666667,81.04193615,2.7875,5,8,3,5.5,6.5,5,6
+242,23,male,Yes,3,1012,Joyful dog bounding through the dandelion field,0.80487597,1,1,2,1.333333333,71.07749234,2.8125,9,9,2,6,5.5,6.5,6
+244,28,female,No,3,1014,A volcano that spews birds,0.743348539,3,3,2,2.666666667,83.07281112,2.925,7,10,2.5,4,6,3.5,4.5
+245,61,female,No,3,1015,Travel through the world in a cloud,0.706176817,4,3,3,3.333333333,75.11503115,2.5625,5,8,5,6.5,6.5,7,7
+247,70,male,No,3,1017,a mountain valley in which a multicolored spaceship has landed,0.764238715,2,2,3,2.333333333,81.1154283,2.775,6,10,4,6.5,6.5,6,7
+248,24,male,No,3,1018,A cavern of steel and metals,0.646702051,2,3,5,3.333333333,89.20073436,2.95,11,8,2,4,4.5,4.5,5
+249,49,female,Yes,3,1019,Green house with red windows sitting on top of a hill with a field of multi colored flowers below it,0.756109953,2,2,4,2.666666667,79.91349243,2.875,7,8,3.5,6.5,7,7,7
+250,35,male,No,3,1020,A purple sky with a red moon,0.649728239,1,1,4,2,74.71103782,2.8625,7,6,2,5,6.5,2,4
+251,58,female,No,3,1021,Dress that looks like a large ocean wave,0.753636658,4,3,4,3.666666667,77.62143802,3.1,6,6,2.5,5,6.5,5.5,4
+252,28,male,No,3,1022,A house as hard as steel.,0.685015976,2,2,3,2.333333333,66.5729627,2.4375,9,5,2.5,5.5,6,4,3.5
+253,34,male,No,3,1023,Two dogs racing toward a rainbow,0.720925331,1,1,1,1,85.05095594,2.2375,9,7,5.5,4.5,7,5.5,6.5
+254,40,male,No,3,1024,Vibrant Electrifying Contemporary Lively Metropolis Kaleidoscopic,0.762629509,2,2,3,2.333333333,71.72263478,2.55,2,3,4,7,7,6.5,7
+256,30,female,No,3,1026,a little town that has rain clouds that drops food,0.749062061,3,3,4,3.333333333,79.22144092,2.925,4,6,1,7,1,4,7
+257,30,male,No,3,1027,A town within a giant statue of liberty,0.716488183,4,4,2,3.333333333,74.6567245,2.9125,8,7,6.5,7,6.5,7,5.5
+258,48,male,No,3,1028,Taxi driven by a surfer. ,0.695409536,2,1,2,1.666666667,74.67549748,2.1875,4,11,4,5,6,6,5
+259,70,female,No,3,1029,A straight road to heaven.,0.701961577,3,2,3,2.666666667,74.83039083,2.7875,7,9,7,7,7,7,6.5
+260,47,female,No,3,1030,Eye that can see into your soul,0.698112011,3,1,2,2,70.77350567,2.9375,8,9,1.5,5.5,7,6.5,7
+263,67,female,Yes,3,1033,A crow that is an angel,0.670852542,2,1,3,2,65.70943857,2.75,6,10,1,7,5,6,4
+264,46,male,Yes,3,1034,A fish on a boat casting a net for humans.,0.707874835,4,4,3,3.666666667,74.79051245,2.8375,7,10,2,4,6,5,5.5
+265,33,female,No,3,1035,a love that never ends,0.692214549,2,2,3,2.333333333,73.51115811,2.95,9,7,3,4,2.5,1.5,5
+266,28,other,No,3,1036,Mole painting in paris,0.708997428,3,3,3,3,70.42756407,2.0125,9,6,1,4,4,1,5.5
+268,52,female,No,3,1038,christmas tree in a jar,0.657866836,2,1,3,2,59.67876776,3.0125,8,10,4,6,6,5,4
+269,26,male,No,3,1039, train coming out of a fireplace that is larger than it,0.759353697,4,3,3,3.333333333,87.57116835,2.8875,9,9,3,3,5.5,6,4
+270,46,female,No,3,1040,mirror reflection water eyes blue,0.674293876,3,2,4,3,73.6637284,3.025,8,9,2,5,5.5,2.5,4.5
+271,34,male,No,3,1041,a meteor crying over spilt milk,0.775249183,4,2,2,2.666666667,77.67258625,3.075,9,9,6,7,7,7,7
+272,35,female,No,3,1042,A monster truck on the moon,0.739268661,2,2,2,2,76.9008124,3.0125,7,8,3,4,4,3,4
+273,22,female,No,3,1043,Rooftop view of the city at night,0.715008438,1,1,3,1.666666667,82.58691032,2.8875,8,6,1.5,6,3.5,1,5.5
+274,23,female,Yes,3,1044,"Bowl ice cream, scoops, spoon, counter, sprinkles, cherry, soda fountain",0.749575078,1,1,3,1.666666667,92.03601011,3.3125,7,9,6.5,6.5,6,4.5,6
+275,37,male,Yes,3,1045,A castle town made out of the various food objects,0.759782434,3,3,4,3.333333333,78.14996963,2.8875,9,11,3.5,5.5,4,1.5,4
+276,54,male,No,3,1046,"ocean, children, men, women, wavez, sky, blue",0.703089535,1,1,2,1.333333333,80.91629574,2.725,6,11,1,4.5,4.5,2.5,3.5
+277,28,male,Yes,3,1047,Two sailors fighting a whale ,0.689049721,2,1,4,2.333333333,72.30921572,2.95,6,10,2,2,5,7,6.5
+278,57,female,No,3,1048,Costume scarier than a clown,0.75296551,2,1,3,2,66.24561804,2.3875,5,6,1,7,5.5,3.5,2.5
+280,39,male,No,3,1050,a treehouse in an open field of grass,0.696116209,2,1,3,2,74.21728855,3.1,5,6,2,4.5,3,4.5,6
+282,42,female,No,3,1052,graveyard within the pastel palace,0.75111264,2,2,2,2,74.78241488,2.9875,7,7,1,3,3.5,2.5,5.5
+283,58,male,No,3,1053,A forest with trees and mountains,0.623463929,1,1,3,1.666666667,74.07998334,2.975,4,11,4,4.5,4.5,5,5.5
+285,25,female,No,3,1055,A tuxedo cat in a tuxedo,0.663683653,2,2,3,2.333333333,76.02245538,2.9125,9,5,4,4,5,2,2.5
+286,25,female,No,3,1056,More than a keyboard of buttons,0.723686576,3,3,3,3,69.84546695,2.8625,4,6,1.5,6,5.5,6,5.5
+287,56,male,No,3,1057,A Highway to Heaven and Hell,0.686787426,3,3,3,3,72.35716681,2.675,4,10,4.5,6,7,7,5
+288,47,male,No,3,1058,It's raining cats and weasels ,0.708524525,2,2,3,2.333333333,86.20420893,2.55,8,10,5,5,6,6,7
+289,65,female,No,3,1059,"Heaven, stars, moon, God, animals, angels",0.632377684,3,2,2,2.333333333,81.31283589,2.0375,6,12,6.5,7,6.5,6,5
+290,71,male,No,3,1060,The bigger they are the harder they fall.,0.681976676,2,3,3,2.666666667,75.679512,2.6875,3,9,3.5,6,6,6,6
+291,63,female,No,3,1061,Snow falling on a sunny desert landscape,0.67943579,2,2,4,2.666666667,83.05680362,3.525,8,12,6,7,7,6.5,7
+292,60,female,No,3,1062,a car that changes into a house,0.703846455,3,3,2,2.666666667,78.89884877,2.9375,6,11,6,4,4.5,3.5,7
+293,25,female,No,3,1063,wildlife art featuring monkeys eating apples,0.725563228,2,1,3,2,74.98508596,2.5875,6,8,1,4,7,3.5,7
+294,39,female,Yes,3,1064,A musical concert where notes are visible in the air,0.765293181,3,2,4,3,77.49923461,3.1375,6,10,1,6.5,6.5,1,6
+295,57,female,No,3,1065,mindlessness that looks like street signs pointing in conflicting directions,0.804042339,4,2,4,3.333333333,79.72504885,3.0375,10,11,1,5.5,7,4,4
+296,25,male,No,3,1066,rhino is bigger than dockey kong,0.765635133,2,2,2,2,73.38071831,2.5125,6,8,3,3.5,2.5,3,3.5
+297,62,female,No,3,1067,A pine forest with mountains behind it,0.70287472,1,1,3,1.666666667,50.62136153,2.6375,8,10,4,6.5,7,7,6.5
+298,44,male,No,3,1068,Touching a phase of the moon in a dream,0.718476474,3,2,4,3,81.19595948,2.975,9,9,1,6.5,5,5,4.5
+299,42,female,No,3,1069,a boys dream in cyberspace,0.712618291,2,4,4,3.333333333,80.1822704,2.4375,5,4,1,6,3,2.5,4
+300,54,female,No,3,1070,Beauty in the eye of the beholder.,0.723936975,4,3,3,3.333333333,75.07107219,3.0875,3,5,6,6,5.5,5,4
+302,25,male,No,3,1072,it feels like I'm talking to a wall,0.767116785,4,3,4,3.666666667,75.43152372,2.025,7,9,2,4.5,6,4.5,4
+304,59,female,No,3,1074,leave on ground in sun,0.686182737,1,1,3,1.666666667,55.24745144,3.15,4,8,5.5,5.5,7,7,4
+305,53,female,No,3,1075,fruit that is not traditional colors,0.722076297,2,1,3,2,75.43495939,2.7,7,10,2.5,4,7,4,6
+306,40,male,No,3,1076,Scenic Idyllic Remote Bucolic Picturesque Untouched,0.749006033,1,1,3,1.666666667,72.30817124,3.5,4,4,4,7,7,7,7
+307,40,male,No,3,1077,A family walking through a park,0.680906534,1,1,2,1.333333333,80.3189253,2.9,7,10,2,5,6.5,5.5,5
+308,63,male,No,3,1078,Mystical Celestial Galactic Enigmatic Cosmic Nebulous,0.730060577,2,2,3,2.333333333,79.68371983,3.425,4,4,4,7,7,7,7
+309,50,female,No,3,1079,A young girl playing with a litter of lab puppies in her backyard.,0.746675551,1,1,2,1.333333333,78.12536827,3.075,7,10,1.5,6,5.5,5.5,6
+310,51,male,No,3,1080,"a field of flowers, monarch butterflies, birds, a walking path, a pond, sunlight and some clouds",0.745495856,2,1,3,2,67.75118772,2.5875,7,8,5,5.5,5.5,4,7
+312,54,female ,No,3,1082,car van old vintage mine ,0.702068686,2,1,3,2,65.56417147,2.4375,4,7,1.5,4.5,5.5,3,3.5
+313,23,male,No,3,1083,"In the realm of dreams, a nebula of imagination swirls, creating a tranquil and fantastical space where thoughts and fantasies blend, inspiring a sense of wonder and endless possibilities.",0.770089865,3,2,2,2.333333333,82.64703902,3.725,7,6,2,4,6,6.5,4
+314,29,male,Yes,3,1084,Old skeleton in bioluminescent plant filled cave,0.808101118,3,2,3,2.666666667,88.2789384,2.725,9,10,2,5.5,6,7,4.5
+315,29,female,Yes,3,1085,space whales wearing armour ,0.682212293,4,2,4,3.333333333,81.38119447,3.0125,8,8,2.5,3.5,7,6,7
+316,53,female,No,3,1086,hell at peace with itself,0.722242236,2,2,3,2.333333333,82.16684533,2.875,5,8,2.5,7,7,4,6
+317,22,female,Yes,3,1087,a melting ice cream cone that melts down into an ice cream waterfall,0.721831322,3,2,3,2.666666667,74.98330041,2.875,8,7,5,7,7,6.5,7
+318,55,female,No,3,1088,A crying baby boy playing in a sand box holding a book.,0.742695808,1,1,2,1.333333333,77.75462751,2.3625,5,9,2.5,7,6.5,4.5,4.5
+319,32,male,Yes,3,1089,An army of tiny people going to war with ants.,0.753223002,4,3,3,3.333333333,70.39747643,2.475,8,10,4,5,6,4,6
+320,49,female,No,3,1090,"A fusion of a pineapple, strawberry and watermelon",0.722753346,2,1,3,2,76.55135056,2.9125,7,8,1.5,6.5,6.5,2.5,6.5
+321,40,female,No,3,1091,Winter on another planet with a blue moon. ,0.697680771,2,3,5,3.333333333,81.04427006,2.675,7,11,1.5,5.5,4,4,6.5
+322,26,female,No,3,1092,Resilience Verdant Transformation Radiant Harmony Rebirth Serenity,0.72725904,2,3,3,2.666666667,71.67653747,3.4625,6,9,5.5,4.5,4,5,6
+323,23,female,No,3,1093,a pair of shoes made for the smallest man alive,0.772983611,2,1,4,2.333333333,84.01870587,2.8,7,8,1,4,4.5,4,5.5
+324,50,female,Yes,3,1094,Snow on the rooftops of a one-room schoolhouse next to a highrise,0.760246217,3,1,5,3,84.34835825,2.6,7,7,5.5,6.5,5,3,6.5
+325,38,female,No,3,1095,The beach inside the window,0.712831855,3,2,5,3.333333333,72.09181935,2.275,4,5,2.5,7,4,5.5,7
+327,27,other,Yes,3,1097,a family of worms that live in a mudpuddle metropolis,0.751844466,3,3,2,2.666666667,80.90883229,3.1125,8,11,5.5,6,3,5,6.5
+328,64,female,No,3,1098,"Water, sand, sunshine, sea oats, dolphin fins.",0.754568994,2,1,2,1.666666667,54.04106293,2.1875,4,5,7,6,5.5,6,6.5
+329,65,male,No,3,1099,unconditional love of a mother,0.736681759,2,1,3,2,71.56180378,2.2875,4,9,3,7,5.5,4.5,5.5
+330,26,male,No,3,1100,An animal that takes care of people,0.716970325,1,1,2,1.333333333,81.44602793,3.0375,6,10,5.5,7,7,7,7
+331,53,female,No,3,1101,a curtain drawn back to reveal outer space,0.721920967,3,2,4,3,87.29774283,3.125,8,11,1,7,6.5,4,5.5
+332,39,male,No,3,1102,a banana with purple seagull wings,0.743546128,4,3,2,3,85.59289133,3.225,9,11,1,4,7,3.5,5.5
+333,41,male,No,3,1103,Jesus riding a donkey into Jerusalem,0.675216377,2,1,3,2,75.44994088,3.05,6,6,4,7,7,6,5
+335,26,other,Yes,3,1105,a giant hermit crab towering over a city,0.7153337,2,2,2,2,77.42900373,2.325,7,6,2.5,4.5,3.5,4,6
+336,59,female,No,3,1106,There are many mirrors but which one is the real you?,0.746995449,3,4,4,3.666666667,74.88256136,2.475,7,10,4,7,7,6.5,6
+338,35,male,No,3,1108,Shooting stars passing by on a dark night.,0.725687027,2,1,4,2.333333333,68.24411026,2.5875,10,5,6.5,4,6.5,7,4
+339,70,male,No,3,1109,Cowboy on a horse riding the rings of saturn,0.752530336,4,3,2,3,79.62563409,2.9125,8,10,1,5.5,6,6,4.5
+340,47,female,No,3,1110,space dragon middle street,0.708626091,2,2,3,2.333333333,76.64921724,2.5875,4,11,1,4,4,1,7
+342,58,female,Yes,3,1112,A warrior woman stomping on a rainbow moon,0.766227305,3,2,2,2.333333333,80.19125971,2.875,5,9,5,6.5,7,6,5.5
+343,43,female,No,3,1113,A watch bigger than a car,0.726086259,3,1,2,2,76.80701706,2.6875,6,11,6,7,6.5,7,7
+344,33,male,Yes,3,1114,a kangaroo in a boxing match against Mike Tyson,0.726094842,4,2,3,3,83.15328441,3.05,7,8,2,7,7,4,7
+345,25,male,No,3,1115,dreams come to life on food,0.708536744,3,3,3,3,82.51783777,2.8875,6,4,4,6.5,7,6.5,4.5
+346,45,female,Yes,3,1116,A hedgehog tunneling in a cupcake,0.745061457,3,2,2,2.333333333,70.79940339,2.9375,6,7,4,6,6,6,5.5
+347,33,female,No,3,1117,when your third eye open you to another world.,0.751994789,4,4,2,3.333333333,74.62602545,2.2625,6,6,5,4.5,3,6,5
+348,25,male,No,3,1118,toy house made of dominos,0.733240843,3,2,4,3,73.33665636,2.4375,6,9,4.5,6,6,4.5,6.5
+349,28,female,Yes,3,1119,a white mammoth in the arctic that has wings  ,0.752839625,3,2,2,2.333333333,83.62472103,2.775,8,8,4.5,5.5,5,4.5,5.5
+350,42,female,No,3,1120,A circle with a triangle in the center,0.639025509,1,1,1,1,73.63796628,2.4875,4,6,1.5,6,6,4,4
+351,81,male,No,3,1121,farm land; tractor; farmer; farm house; truck; cows; pigs; chickens; children; laundry line; bright sun,0.717696965,1,1,3,1.666666667,76.29956922,2.95,7,7,2.5,7,5,6.5,4.5
+352,51,other,Yes,3,1122,flippant spatula wielding ant lions,0.790478468,3,3,2,2.666666667,90.2950483,2.925,6,10,2,2.5,4,2,6
+353,25,female,No,3,1123,The monkey was playing in the garden.,0.712882936,1,1,2,1.333333333,77.41572428,2.7125,4,6,3,4,3.5,3.5,4.5
+354,35,male,No,3,1124,An epic beauty like art,0.729064882,2,2,4,2.666666667,80.3003824,1.3375,3,6,3.5,7,6.5,7,6.5
+355,35,male,No,3,1125,A ghost wandering an old mansion hall,0.711163759,2,1,4,2.333333333,77.98051625,2.8125,7,8,5.5,7,7,7,6.5
+356,58,female,No,3,1126,an apple a day keeps the doctor away,0.771773517,2,3,2,2.333333333,79.56458601,2.925,7,9,2.5,7,7,4.5,5
+357,48,female,No,3,1127,Black night stars skyline midnight ,0.643420219,1,1,5,2.333333333,71.91029599,2.4,7,6,5,6,5.5,7,6.5
+358,51,female,No,3,1128,A wolf howls under lunar eclipse.,0.735516965,2,1,4,2.333333333,70.07453711,2.6625,6,10,3,6.5,7,3.5,6.5
+359,53,female,Yes,3,1129,rain drops with angry faces  dropping down from dark clouds,0.747967124,3,2,3,2.666666667,71.22126179,2.7125,6,7,6.5,6,6,5.5,4.5
+361,36,male,No,3,1131,A girl smiling while watching a sunset.,0.69799459,1,1,4,2,74.47093197,3.5,10,5,5.5,4,6.5,7,6.5
+362,65,female,No,3,1132,Sun setting on a person's face,0.700841725,3,2,3,2.666666667,81.37396798,2.475,4,8,1.5,6.5,3,1,7
+363,46,female,No,3,1133,Two hands holding a plant on the right and a kitten's paw on the left,0.742520511,2,3,2,2.333333333,79.98832454,3.3875,7,7,1.5,6,6.5,4,6
+364,50,female,No,3,1134,"orange, whiskers, paws, meows, purrs, pet, friendly, sneaks, night",0.794759333,1,1,2,1.333333333,76.2557922,2.475,5,6,3.5,5,7,4.5,6
+365,69,female,No,3,1135,weapons of war shooting bullets and bombs that become flowers,0.749905527,4,3,2,3,78.81809349,2.35,6,10,4,7,7,7,5.5
+366,29,male,No,3,1136,A space cowboy walking alongside his alien dog,0.751899958,4,3,2,3,79.28937109,3.175,5,7,1,6.5,6.5,5,6
+368,37,male,No,3,1138,umbrellas with faces flying through an ice storm,0.765405118,4,2,2,2.666666667,88.87203916,2.675,9,7,4,6,5,3.5,7
+369,56,female,No,3,1139,"nothing, white, glory, purity, strength",0.660865188,3,2,3,2.666666667,76.16893759,2.1125,3,5,4,6,5,7,7
+370,30,male,No,3,1140,An elephant balancing on a floating feather.,0.701782227,4,2,4,3.333333333,83.34643608,3.6375,6,11,5,6,4.5,5.5,5.5
+373,46,female,No,3,1143,a sunset on a beautiful day,0.604481459,2,2,3,2.333333333,81.88925242,2.875,8,9,7,4,4,4,7
+374,27,female,Yes,3,1144,a monkey that is swinging from banana vines,0.730439126,1,1,2,1.333333333,81.89756029,2.75,10,8,2,6,5.5,3,3
+375,66,female,No,3,1145,"Peace, Wonder, Grace, Joy, Melancholy, Allure",0.685068488,1,3,3,2.333333333,79.0239652,1.55,5,12,4.5,6,4.5,5.5,3
+377,41,male,No,3,1147,A browser as a person secretly collecting all the user's information ,0.746226609,4,3,2,3,75.25637948,2.4625,6,8,6,4.5,5,4,4.5
+378,49,female,No,3,1148,"A loud, echoing whisper",0.592925131,4,2,3,3,72.68862164,2.775,6,9,7,6.5,4,4,6
+379,38,female,Yes,3,1149,black metal horse moving through tall lush grass in the open field and sky is clear bubbles,0.778248847,4,3,3,3.333333333,83.28843978,2.2875,4,6,1.5,7,6.5,7,7
+382,45,female,Yes,3,1152,"Beautiful sunset, haunted spooky village on a steep hillside",0.769961357,2,1,5,2.666666667,80.27001421,2.6125,4,6,6,4.5,5.5,5.5,5.5
+383,36,male,No,3,1153,A home full of penguins floating in a volcano. ,0.73286128,4,4,4,4,76.68279629,2.8,9,11,6,6,6.5,5.5,5.5
+384,49,male,No,3,1154,new image shown,0.626809776,1,1,3,1.666666667,NA,3.2625,5,7,2.5,6.5,6.5,3.5,6.5
